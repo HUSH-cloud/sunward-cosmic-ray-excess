@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this release and the original data providers listed in DATA.md."
+title: "Sunward Cosmic-Ray Excess in the Hours Before ICME-Associated Disturbances Reach Earth"
+type: software
+authors:
+  - family-names: Ge
+    given-names: Zongyuan
+  - family-names: Zhong
+    given-names: Jundong
+  - family-names: Li
+    given-names: Haoyang
+  - family-names: Zhou
+    given-names: Wei
+  - family-names: Wang
+    given-names: Zhaoming
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/HUSH-cloud/sunward-cosmic-ray-excess"
+url: "https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.0.0"
+license: MIT
+keywords:
+  - cosmic rays
+  - muons
+  - interplanetary coronal mass ejections
+  - space weather

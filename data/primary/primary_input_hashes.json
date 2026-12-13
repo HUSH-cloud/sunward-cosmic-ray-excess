@@ -1,0 +1,9 @@
+{
+  "merged_interplanetary_disturbance_arrivals.csv": "32b9ca6f102162901cd6146013a78a4eba518d0933f891fdd2f274985f7373ad",
+  "muon_sunward_and_antisunward_contrasts_hourly.parquet": "b20a9615e37a7cf53d368d838d4a1469e81673c204fe17e2e5ce4e06fcfbc691",
+  "nagoya_2001_2005_directional_contrasts_hourly.parquet": "e77aff4ab3b15adf0aaef996936781c4eca44326760443a263669a6097c3431a",
+  "neutron_monitor_anisotropy_hourly.parquet": "c6ec4a3c9fd48cd5b729b895674d6556bd756186f01d2a49ebda3bfb83d09423",
+  "oliveira_interplanetary_shocks_2024.txt": "9816f6e58342dcd01f03c78b0a5943803bd4af6be00a80ff768fb0e9e951b7bd",
+  "omni_hourly_2001_2026.parquet": "019e3fbf4ae6804bd098bb42454e622ea2316c2f2b652bb5c94ba7994b824baa",
+  "stream_interfaces.csv": "1f0580cc536ed963a99b4ffd2bafc673d5569931447a71246f39bb229787fa0a"
+}

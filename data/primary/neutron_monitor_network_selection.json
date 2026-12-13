@@ -1,0 +1,246 @@
+{
+ "name": "kiel_excluded",
+ "stations": [
+  "THUL",
+  "INVK",
+  "APTY",
+  "OULU",
+  "NEWK",
+  "LMKS",
+  "ROME",
+  "ATHN",
+  "SOPO",
+  "KERG",
+  "MOSC",
+  "JUNG1",
+  "AATB",
+  "FSMT",
+  "MXCO",
+  "NAIN",
+  "PWNK"
+ ],
+ "core": [
+  "THUL",
+  "INVK",
+  "APTY",
+  "OULU",
+  "NEWK",
+  "LMKS",
+  "ROME",
+  "ATHN",
+  "SOPO",
+  "KERG",
+  "MOSC",
+  "JUNG1",
+  "AATB",
+  "FSMT",
+  "MXCO",
+  "NAIN",
+  "PWNK"
+ ],
+ "excluded": [
+  "KIEL2",
+  "KIEL"
+ ],
+ "rules": {
+  "min_coverage_2001_2016": 0.75,
+  "min_coverage_2017_2026": 0.75,
+  "min_r2": 0.9,
+  "max_split_dlambda_deg": 20.0,
+  "max_sigma_pct": 1.0
+ },
+ "candidates": {
+  "AATB": {
+   "coverage_2001_2016": 0.908,
+   "coverage_2017_2026": 0.967,
+   "selected": true,
+   "reason": "合格"
+  },
+  "ARNM": {
+   "coverage_2001_2016": 0.26,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "BKSN": {
+   "coverage_2001_2016": 0.451,
+   "coverage_2017_2026": 0.986,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "CALG": {
+   "coverage_2001_2016": 0.498,
+   "coverage_2017_2026": 0.418,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "CALM": {
+   "coverage_2001_2016": 0.275,
+   "coverage_2017_2026": 0.875,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "DOMC": {
+   "coverage_2001_2016": 0.12,
+   "coverage_2017_2026": 0.975,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "DRBS": {
+   "coverage_2001_2016": 0.742,
+   "coverage_2017_2026": 0.972,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "ESOI": {
+   "coverage_2001_2016": 0.561,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "FSMT": {
+   "coverage_2001_2016": 0.996,
+   "coverage_2017_2026": 0.994,
+   "selected": true,
+   "reason": "合格"
+  },
+  "HRMS": {
+   "coverage_2001_2016": 0.062,
+   "coverage_2017_2026": 0.347,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "IRK2": {
+   "coverage_2001_2016": 0.266,
+   "coverage_2017_2026": 0.56,
+   "selected": false,
+   "reason": "与 IRKT 同址"
+  },
+  "IRKT": {
+   "coverage_2001_2016": 0.328,
+   "coverage_2017_2026": 0.619,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "JBGO": {
+   "coverage_2001_2016": 0.065,
+   "coverage_2017_2026": 0.932,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "JUNG": {
+   "coverage_2001_2016": 0.523,
+   "coverage_2017_2026": 0.996,
+   "selected": false,
+   "reason": "与 JUNG1 同址"
+  },
+  "MCMU": {
+   "coverage_2001_2016": 0.992,
+   "coverage_2017_2026": 0.002,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "MGDN": {
+   "coverage_2001_2016": 0.345,
+   "coverage_2017_2026": 0.087,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "MRNY": {
+   "coverage_2001_2016": 0.387,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "MWSN": {
+   "coverage_2001_2016": 0.246,
+   "coverage_2017_2026": 0.829,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "MXCO": {
+   "coverage_2001_2016": 0.914,
+   "coverage_2017_2026": 0.989,
+   "selected": true,
+   "reason": "合格"
+  },
+  "NAIN": {
+   "coverage_2001_2016": 0.987,
+   "coverage_2017_2026": 0.992,
+   "selected": true,
+   "reason": "合格"
+  },
+  "NANM": {
+   "coverage_2001_2016": 0.527,
+   "coverage_2017_2026": 0.414,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "NRLK": {
+   "coverage_2001_2016": 0.388,
+   "coverage_2017_2026": 0.639,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "NVBK": {
+   "coverage_2001_2016": 0.001,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "PSNM": {
+   "coverage_2001_2016": 0.0,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "PTFM": {
+   "coverage_2001_2016": 0.063,
+   "coverage_2017_2026": 0.389,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "PWNK": {
+   "coverage_2001_2016": 0.884,
+   "coverage_2017_2026": 0.997,
+   "selected": true,
+   "reason": "合格"
+  },
+  "SNAE": {
+   "coverage_2001_2016": 0.0,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "TERA": {
+   "coverage_2001_2016": 0.51,
+   "coverage_2017_2026": 0.986,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "TIBT": {
+   "coverage_2001_2016": 0.0,
+   "coverage_2017_2026": 0.0,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "TSMB": {
+   "coverage_2001_2016": 0.036,
+   "coverage_2017_2026": 0.232,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "TXBY": {
+   "coverage_2001_2016": 0.366,
+   "coverage_2017_2026": 0.989,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  },
+  "YKTK": {
+   "coverage_2001_2016": 0.377,
+   "coverage_2017_2026": 0.996,
+   "selected": false,
+   "reason": "覆盖率不足（要求 0.75 / 0.75）"
+  }
+ }
+}

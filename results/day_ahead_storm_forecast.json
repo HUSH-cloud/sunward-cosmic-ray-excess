@@ -1,0 +1,14 @@
+{
+  "n_storms": 489,
+  "n_test_hours": 75963,
+  "baseline_auc": 0.6965669454978572,
+  "augmented_auc": 0.686141546954977,
+  "auc_difference": {
+    "value": -0.0104,
+    "ci95": [
+      -0.0261,
+      0.0066
+    ]
+  },
+  "n_boot": 1000
+}

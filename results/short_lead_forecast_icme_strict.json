@@ -1,0 +1,2795 @@
+{
+ "config": {
+  "kind": "icme_strict",
+  "primary": {
+   "kind": "arrival",
+   "lead_h": 0,
+   "window_h": 12
+  },
+  "train": "2006-04 to 2016",
+  "test": "2017 to 2025",
+  "blocks": {
+   "muon_cone": [
+    "mu_D3",
+    "mu_D6",
+    "mu_D12",
+    "mu_xipar6"
+   ],
+   "muon_selected": [
+    "mu_xi_x_6",
+    "mu_xi_x_12",
+    "mu_amp_6",
+    "mu_amp_12",
+    "mu_perp_amp_6",
+    "mu_perp_amp_12",
+    "mu_E_field_6",
+    "mu_E_field_12",
+    "mu_E_sun_6",
+    "mu_E_sun_12"
+   ],
+   "nm_a1": [
+    "a1_max24",
+    "a1_mean24",
+    "a1_last"
+   ],
+   "nm_all": [
+    "a1_max24",
+    "a1_mean24",
+    "a1_last",
+    "disp_max24",
+    "a0_last",
+    "a0_min24",
+    "a1_change",
+    "disp_change",
+    "a0_change24",
+    "a0_dev7d",
+    "a1_mean7d",
+    "disp_mean7d",
+    "a0_mean7d",
+    "a1_rank90",
+    "spec_mean24",
+    "spec_dev7d",
+    "perp_excess24",
+    "par_deficit24"
+   ],
+   "all_cr": [
+    "a1_max24",
+    "a1_mean24",
+    "a1_last",
+    "disp_max24",
+    "a0_last",
+    "a0_min24",
+    "a1_change",
+    "disp_change",
+    "a0_change24",
+    "a0_dev7d",
+    "a1_mean7d",
+    "disp_mean7d",
+    "a0_mean7d",
+    "a1_rank90",
+    "spec_mean24",
+    "spec_dev7d",
+    "perp_excess24",
+    "par_deficit24",
+    "mu_xi_x_6",
+    "mu_xi_x_12",
+    "mu_amp_6",
+    "mu_amp_12",
+    "mu_perp_amp_6",
+    "mu_perp_amp_12",
+    "mu_E_field_6",
+    "mu_E_field_12",
+    "mu_E_sun_6",
+    "mu_E_sun_12"
+   ],
+   "muon_selected_no_field": [
+    "mu_xi_x_6",
+    "mu_xi_x_12",
+    "mu_amp_6",
+    "mu_amp_12",
+    "mu_perp_amp_6",
+    "mu_perp_amp_12",
+    "mu_E_sun_6",
+    "mu_E_sun_12"
+   ]
+  },
+  "selected_quantities": [
+   "xi_x",
+   "amp",
+   "perp_amp",
+   "E_field",
+   "E_sun"
+  ],
+  "prespecified_blocks": [
+   "muon_cone",
+   "nm_a1"
+  ],
+  "n_boot": 1000
+ },
+ "by_config": {
+  "L0_W12": {
+   "n_events": 103,
+   "n_hours": 63713,
+   "base_rate": 0.0191,
+   "auc": {
+    "near": {
+     "value": 0.6125,
+     "ci95": [
+      0.5555,
+      0.6657
+     ]
+    },
+    "full": {
+     "value": 0.6781,
+     "ci95": [
+      0.6236,
+      0.7306
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.6922,
+     "ci95": [
+      0.6368,
+      0.7438
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.725,
+     "ci95": [
+      0.6723,
+      0.7757
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.7094,
+     "ci95": [
+      0.6525,
+      0.7641
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.6955,
+     "ci95": [
+      0.6425,
+      0.7441
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.7249,
+     "ci95": [
+      0.6793,
+      0.7712
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.7258,
+     "ci95": [
+      0.6739,
+      0.7765
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.6883,
+     "ci95": [
+      0.6323,
+      0.7411
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.6888,
+     "ci95": [
+      0.6353,
+      0.7349
+     ]
+    },
+    "muon only": {
+     "value": 0.652,
+     "ci95": [
+      0.587,
+      0.7133
+     ]
+    },
+    "nm only": {
+     "value": 0.641,
+     "ci95": [
+      0.5812,
+      0.6919
+     ]
+    }
+   },
+   "auc_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0141,
+     "ci95": [
+      0.0003,
+      0.029
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0469,
+     "ci95": [
+      0.0197,
+      0.0749
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0313,
+     "ci95": [
+      0.0141,
+      0.049
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0174,
+     "ci95": [
+      -0.0148,
+      0.0506
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0468,
+     "ci95": [
+      0.0084,
+      0.0817
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0477,
+     "ci95": [
+      0.0232,
+      0.0723
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.0758,
+     "ci95": [
+      0.0294,
+      0.1259
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0763,
+     "ci95": [
+      0.0128,
+      0.1336
+     ]
+    },
+    "full - near": {
+     "value": 0.0656,
+     "ci95": [
+      0.0109,
+      0.1196
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0294,
+     "ci95": [
+      0.007,
+      0.0516
+     ]
+    }
+   },
+   "brier": {
+    "near": {
+     "value": 0.0186,
+     "ci95": [
+      0.014,
+      0.0229
+     ]
+    },
+    "full": {
+     "value": 0.0191,
+     "ci95": [
+      0.0145,
+      0.0235
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.0191,
+     "ci95": [
+      0.0145,
+      0.0235
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.0191,
+     "ci95": [
+      0.0145,
+      0.0234
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.0192,
+     "ci95": [
+      0.0146,
+      0.0235
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.0192,
+     "ci95": [
+      0.0147,
+      0.0235
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.0193,
+     "ci95": [
+      0.0148,
+      0.0235
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.019,
+     "ci95": [
+      0.0145,
+      0.0234
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.0186,
+     "ci95": [
+      0.014,
+      0.0229
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.0189,
+     "ci95": [
+      0.0143,
+      0.0231
+     ]
+    },
+    "muon only": {
+     "value": 0.0186,
+     "ci95": [
+      0.014,
+      0.023
+     ]
+    },
+    "nm only": {
+     "value": 0.0188,
+     "ci95": [
+      0.0142,
+      0.0231
+     ]
+    }
+   },
+   "brier_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0,
+     "ci95": [
+      -0.0001,
+      0.0002
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0,
+     "ci95": [
+      -0.0003,
+      0.0003
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0001,
+     "ci95": [
+      -0.0003,
+      0.0008
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0002,
+     "ci95": [
+      -0.0003,
+      0.0006
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0002,
+     "ci95": [
+      -0.0004,
+      0.0008
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": -0.0001,
+     "ci95": [
+      -0.0003,
+      0.0002
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": -0.0001,
+     "ci95": [
+      -0.0002,
+      0.0001
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0002,
+     "ci95": [
+      -0.0004,
+      0.001
+     ]
+    },
+    "full - near": {
+     "value": 0.0004,
+     "ci95": [
+      0.0001,
+      0.0009
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0001,
+     "ci95": [
+      -0.0002,
+      0.0003
+     ]
+    }
+   },
+   "hit_strict": {
+    "near": {
+     "value": 0.3495,
+     "ci95": [
+      0.2604,
+      0.4602
+     ]
+    },
+    "full": {
+     "value": 0.4175,
+     "ci95": [
+      0.3137,
+      0.5354
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.4078,
+     "ci95": [
+      0.2956,
+      0.5294
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.5534,
+     "ci95": [
+      0.4386,
+      0.6531
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.4563,
+     "ci95": [
+      0.3684,
+      0.5895
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.4563,
+     "ci95": [
+      0.3694,
+      0.5641
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.5631,
+     "ci95": [
+      0.4646,
+      0.6548
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.5534,
+     "ci95": [
+      0.4522,
+      0.6476
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.4951,
+     "ci95": [
+      0.3977,
+      0.5926
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.5146,
+     "ci95": [
+      0.4215,
+      0.6
+     ]
+    },
+    "muon only": {
+     "value": 0.5049,
+     "ci95": [
+      0.3964,
+      0.6141
+     ]
+    },
+    "nm only": {
+     "value": 0.3981,
+     "ci95": [
+      0.28,
+      0.4857
+     ]
+    }
+   },
+   "hit_strict_diff": {
+    "full + muon_cone - full": {
+     "value": -0.0097,
+     "ci95": [
+      -0.0792,
+      0.0549
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.1359,
+     "ci95": [
+      0.036,
+      0.2157
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0388,
+     "ci95": [
+      -0.0305,
+      0.1444
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0388,
+     "ci95": [
+      -0.0518,
+      0.1414
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.1456,
+     "ci95": [
+      0.0366,
+      0.2366
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.1359,
+     "ci95": [
+      0.0288,
+      0.2255
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.1456,
+     "ci95": [
+      0.0283,
+      0.2396
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.165,
+     "ci95": [
+      0.043,
+      0.2673
+     ]
+    },
+    "full - near": {
+     "value": 0.068,
+     "ci95": [
+      -0.0316,
+      0.178
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.1068,
+     "ci95": [
+      0.0107,
+      0.1684
+     ]
+    }
+   },
+   "hit_window": {
+    "near": {
+     "value": 0.5254,
+     "ci95": [
+      0.4453,
+      0.6317
+     ]
+    },
+    "full": {
+     "value": 0.5339,
+     "ci95": [
+      0.4298,
+      0.6572
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.5847,
+     "ci95": [
+      0.4882,
+      0.6834
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.6525,
+     "ci95": [
+      0.5534,
+      0.74
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.6186,
+     "ci95": [
+      0.4876,
+      0.7155
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.5678,
+     "ci95": [
+      0.4841,
+      0.66
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.661,
+     "ci95": [
+      0.5705,
+      0.7521
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.6695,
+     "ci95": [
+      0.5671,
+      0.7417
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.7034,
+     "ci95": [
+      0.6111,
+      0.8
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.5932,
+     "ci95": [
+      0.5042,
+      0.6777
+     ]
+    },
+    "muon only": {
+     "value": 0.6525,
+     "ci95": [
+      0.5467,
+      0.75
+     ]
+    },
+    "nm only": {
+     "value": 0.4831,
+     "ci95": [
+      0.3656,
+      0.5598
+     ]
+    }
+   },
+   "hit_window_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0508,
+     "ci95": [
+      -0.0227,
+      0.1121
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.1186,
+     "ci95": [
+      0.0161,
+      0.2204
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0847,
+     "ci95": [
+      -0.0084,
+      0.1371
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0339,
+     "ci95": [
+      -0.087,
+      0.1322
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.1271,
+     "ci95": [
+      0.009,
+      0.2193
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.1356,
+     "ci95": [
+      0.0234,
+      0.2157
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.178,
+     "ci95": [
+      0.0725,
+      0.2636
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0678,
+     "ci95": [
+      -0.0632,
+      0.168
+     ]
+    },
+    "full - near": {
+     "value": 0.0085,
+     "ci95": [
+      -0.1076,
+      0.1142
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0932,
+     "ci95": [
+      0.0258,
+      0.1712
+     ]
+    }
+   },
+   "pr_auc": {
+    "near": 0.0345,
+    "full": 0.0385,
+    "full + muon_cone": 0.0397,
+    "full + muon_selected": 0.0478,
+    "full + nm_a1": 0.044,
+    "full + nm_all": 0.0468,
+    "full + all_cr": 0.053,
+    "full + muon_selected_no_field": 0.0497,
+    "near + muon_selected": 0.0466,
+    "near + all_cr": 0.0517,
+    "muon only": 0.0457,
+    "nm only": 0.0426
+   },
+   "n_train_hours": 85196,
+   "n_train_positive": 1996,
+   "n_events_window": 118,
+   "alarm_lead": {
+    "full": {
+     "n_warned": 63,
+     "median_first_alarm_h": 11.0,
+     "fraction_warned_6h_ahead": 0.4661
+    },
+    "full + muon_selected": {
+     "n_warned": 77,
+     "median_first_alarm_h": 11.0,
+     "fraction_warned_6h_ahead": 0.5593
+    },
+    "full + all_cr": {
+     "n_warned": 78,
+     "median_first_alarm_h": 11.0,
+     "fraction_warned_6h_ahead": 0.5508
+    }
+   }
+  },
+  "L6_W12": {
+   "n_events": 102,
+   "n_hours": 63713,
+   "base_rate": 0.0185,
+   "auc": {
+    "near": {
+     "value": 0.6025,
+     "ci95": [
+      0.5509,
+      0.6538
+     ]
+    },
+    "full": {
+     "value": 0.6776,
+     "ci95": [
+      0.6295,
+      0.7273
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.6873,
+     "ci95": [
+      0.6405,
+      0.7361
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.7094,
+     "ci95": [
+      0.6654,
+      0.7546
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.701,
+     "ci95": [
+      0.6506,
+      0.7508
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.6759,
+     "ci95": [
+      0.6245,
+      0.7259
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.6913,
+     "ci95": [
+      0.6465,
+      0.7381
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.7068,
+     "ci95": [
+      0.6621,
+      0.7522
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.6532,
+     "ci95": [
+      0.6033,
+      0.7034
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.6505,
+     "ci95": [
+      0.6011,
+      0.6968
+     ]
+    },
+    "muon only": {
+     "value": 0.6166,
+     "ci95": [
+      0.5565,
+      0.6712
+     ]
+    },
+    "nm only": {
+     "value": 0.6247,
+     "ci95": [
+      0.5703,
+      0.6768
+     ]
+    }
+   },
+   "auc_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0096,
+     "ci95": [
+      -0.0026,
+      0.0228
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0317,
+     "ci95": [
+      0.0098,
+      0.0535
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0234,
+     "ci95": [
+      0.0021,
+      0.0446
+     ]
+    },
+    "full + nm_all - full": {
+     "value": -0.0018,
+     "ci95": [
+      -0.0365,
+      0.0318
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0137,
+     "ci95": [
+      -0.0254,
+      0.0505
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0292,
+     "ci95": [
+      0.0096,
+      0.0485
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.0508,
+     "ci95": [
+      0.014,
+      0.0857
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.048,
+     "ci95": [
+      -0.0066,
+      0.0973
+     ]
+    },
+    "full - near": {
+     "value": 0.0752,
+     "ci95": [
+      0.0165,
+      0.1295
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0155,
+     "ci95": [
+      -0.0034,
+      0.0345
+     ]
+    }
+   },
+   "brier": {
+    "near": {
+     "value": 0.0181,
+     "ci95": [
+      0.0137,
+      0.0224
+     ]
+    },
+    "full": {
+     "value": 0.0186,
+     "ci95": [
+      0.0142,
+      0.023
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.0187,
+     "ci95": [
+      0.0143,
+      0.023
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.0188,
+     "ci95": [
+      0.0144,
+      0.0231
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.0189,
+     "ci95": [
+      0.0144,
+      0.0232
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.0191,
+     "ci95": [
+      0.0147,
+      0.0233
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.0193,
+     "ci95": [
+      0.0148,
+      0.0235
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.0187,
+     "ci95": [
+      0.0143,
+      0.023
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.0181,
+     "ci95": [
+      0.0137,
+      0.0223
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.0187,
+     "ci95": [
+      0.0143,
+      0.023
+     ]
+    },
+    "muon only": {
+     "value": 0.0181,
+     "ci95": [
+      0.0136,
+      0.0223
+     ]
+    },
+    "nm only": {
+     "value": 0.0186,
+     "ci95": [
+      0.0142,
+      0.0228
+     ]
+    }
+   },
+   "brier_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0,
+     "ci95": [
+      -0.0001,
+      0.0002
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0001,
+     "ci95": [
+      -0.0001,
+      0.0004
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0002,
+     "ci95": [
+      -0.0002,
+      0.0011
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0004,
+     "ci95": [
+      -0.0001,
+      0.001
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0006,
+     "ci95": [
+      -0.0,
+      0.0014
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0001,
+     "ci95": [
+      -0.0001,
+      0.0003
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": -0.0,
+     "ci95": [
+      -0.0001,
+      0.0001
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0006,
+     "ci95": [
+      -0.0,
+      0.0015
+     ]
+    },
+    "full - near": {
+     "value": 0.0005,
+     "ci95": [
+      0.0001,
+      0.001
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0002,
+     "ci95": [
+      -0.0,
+      0.0005
+     ]
+    }
+   },
+   "hit_strict": {
+    "near": {
+     "value": 0.3529,
+     "ci95": [
+      0.2441,
+      0.4634
+     ]
+    },
+    "full": {
+     "value": 0.451,
+     "ci95": [
+      0.3263,
+      0.5391
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.451,
+     "ci95": [
+      0.359,
+      0.5702
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.5392,
+     "ci95": [
+      0.4157,
+      0.6364
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.4804,
+     "ci95": [
+      0.3777,
+      0.5966
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.4412,
+     "ci95": [
+      0.3522,
+      0.5334
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.5,
+     "ci95": [
+      0.3979,
+      0.604
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.5294,
+     "ci95": [
+      0.4215,
+      0.6415
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.4608,
+     "ci95": [
+      0.3536,
+      0.562
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.4608,
+     "ci95": [
+      0.3814,
+      0.5447
+     ]
+    },
+    "muon only": {
+     "value": 0.4216,
+     "ci95": [
+      0.3119,
+      0.5349
+     ]
+    },
+    "nm only": {
+     "value": 0.3627,
+     "ci95": [
+      0.2604,
+      0.4463
+     ]
+    }
+   },
+   "hit_strict_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0,
+     "ci95": [
+      -0.0268,
+      0.1031
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0882,
+     "ci95": [
+      0.0177,
+      0.1818
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0294,
+     "ci95": [
+      -0.0354,
+      0.1382
+     ]
+    },
+    "full + nm_all - full": {
+     "value": -0.0098,
+     "ci95": [
+      -0.087,
+      0.1161
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.049,
+     "ci95": [
+      -0.0342,
+      0.175
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0784,
+     "ci95": [
+      0.0196,
+      0.1811
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.1078,
+     "ci95": [
+      0.0288,
+      0.19
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.1078,
+     "ci95": [
+      -0.0088,
+      0.2264
+     ]
+    },
+    "full - near": {
+     "value": 0.098,
+     "ci95": [
+      -0.0385,
+      0.1975
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0588,
+     "ci95": [
+      -0.0412,
+      0.1505
+     ]
+    }
+   },
+   "hit_window": {
+    "near": {
+     "value": 0.5122,
+     "ci95": [
+      0.432,
+      0.6038
+     ]
+    },
+    "full": {
+     "value": 0.5691,
+     "ci95": [
+      0.438,
+      0.6566
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.6016,
+     "ci95": [
+      0.5115,
+      0.7103
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.6179,
+     "ci95": [
+      0.5142,
+      0.7091
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.6016,
+     "ci95": [
+      0.5102,
+      0.7109
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.561,
+     "ci95": [
+      0.4731,
+      0.6532
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.6098,
+     "ci95": [
+      0.5143,
+      0.703
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.5935,
+     "ci95": [
+      0.5048,
+      0.6944
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.6179,
+     "ci95": [
+      0.5197,
+      0.7198
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.5691,
+     "ci95": [
+      0.4921,
+      0.648
+     ]
+    },
+    "muon only": {
+     "value": 0.5528,
+     "ci95": [
+      0.45,
+      0.6446
+     ]
+    },
+    "nm only": {
+     "value": 0.5041,
+     "ci95": [
+      0.4074,
+      0.5841
+     ]
+    }
+   },
+   "hit_window_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0325,
+     "ci95": [
+      -0.0071,
+      0.1344
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0488,
+     "ci95": [
+      -0.0099,
+      0.1364
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0325,
+     "ci95": [
+      -0.0381,
+      0.1539
+     ]
+    },
+    "full + nm_all - full": {
+     "value": -0.0081,
+     "ci95": [
+      -0.0916,
+      0.1305
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0407,
+     "ci95": [
+      -0.0315,
+      0.1544
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0244,
+     "ci95": [
+      -0.0316,
+      0.1405
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.1057,
+     "ci95": [
+      0.0305,
+      0.1866
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0569,
+     "ci95": [
+      -0.0407,
+      0.1491
+     ]
+    },
+    "full - near": {
+     "value": 0.0569,
+     "ci95": [
+      -0.0833,
+      0.1429
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0488,
+     "ci95": [
+      -0.032,
+      0.1287
+     ]
+    }
+   },
+   "pr_auc": {
+    "near": 0.0296,
+    "full": 0.0364,
+    "full + muon_cone": 0.0372,
+    "full + muon_selected": 0.0391,
+    "full + nm_a1": 0.0383,
+    "full + nm_all": 0.0387,
+    "full + all_cr": 0.0406,
+    "full + muon_selected_no_field": 0.0407,
+    "near + muon_selected": 0.0345,
+    "near + all_cr": 0.0361,
+    "muon only": 0.0337,
+    "nm only": 0.034
+   },
+   "n_train_hours": 85192,
+   "n_train_positive": 1952,
+   "n_events_window": 123,
+   "alarm_lead": {
+    "full": {
+     "n_warned": 70,
+     "median_first_alarm_h": 15.0,
+     "fraction_warned_6h_ahead": 0.5691
+    },
+    "full + muon_selected": {
+     "n_warned": 76,
+     "median_first_alarm_h": 14.5,
+     "fraction_warned_6h_ahead": 0.6179
+    },
+    "full + all_cr": {
+     "n_warned": 75,
+     "median_first_alarm_h": 15.0,
+     "fraction_warned_6h_ahead": 0.6098
+    }
+   }
+  },
+  "L12_W12": {
+   "n_events": 99,
+   "n_hours": 63713,
+   "base_rate": 0.0174,
+   "auc": {
+    "near": {
+     "value": 0.5707,
+     "ci95": [
+      0.5196,
+      0.6242
+     ]
+    },
+    "full": {
+     "value": 0.6702,
+     "ci95": [
+      0.6103,
+      0.7286
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.672,
+     "ci95": [
+      0.6161,
+      0.7285
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.6931,
+     "ci95": [
+      0.6407,
+      0.7443
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.6876,
+     "ci95": [
+      0.6296,
+      0.7436
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.673,
+     "ci95": [
+      0.6137,
+      0.7284
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.6801,
+     "ci95": [
+      0.6293,
+      0.7324
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.6894,
+     "ci95": [
+      0.6364,
+      0.7429
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.6148,
+     "ci95": [
+      0.5591,
+      0.6769
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.621,
+     "ci95": [
+      0.5702,
+      0.6725
+     ]
+    },
+    "muon only": {
+     "value": 0.5807,
+     "ci95": [
+      0.5295,
+      0.6342
+     ]
+    },
+    "nm only": {
+     "value": 0.6144,
+     "ci95": [
+      0.5568,
+      0.666
+     ]
+    }
+   },
+   "auc_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0018,
+     "ci95": [
+      -0.0104,
+      0.014
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0229,
+     "ci95": [
+      0.003,
+      0.0443
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0174,
+     "ci95": [
+      -0.0035,
+      0.0369
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0028,
+     "ci95": [
+      -0.0306,
+      0.0348
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0099,
+     "ci95": [
+      -0.0288,
+      0.047
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0192,
+     "ci95": [
+      0.0003,
+      0.0392
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.0441,
+     "ci95": [
+      0.0058,
+      0.0821
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0503,
+     "ci95": [
+      0.0018,
+      0.1004
+     ]
+    },
+    "full - near": {
+     "value": 0.0995,
+     "ci95": [
+      0.0328,
+      0.1646
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0071,
+     "ci95": [
+      -0.0111,
+      0.0274
+     ]
+    }
+   },
+   "brier": {
+    "near": {
+     "value": 0.0172,
+     "ci95": [
+      0.0132,
+      0.0213
+     ]
+    },
+    "full": {
+     "value": 0.0178,
+     "ci95": [
+      0.0136,
+      0.0219
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.0179,
+     "ci95": [
+      0.0138,
+      0.022
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.018,
+     "ci95": [
+      0.0138,
+      0.0221
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.0181,
+     "ci95": [
+      0.0138,
+      0.0222
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.0186,
+     "ci95": [
+      0.0143,
+      0.0228
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.019,
+     "ci95": [
+      0.0145,
+      0.0233
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.018,
+     "ci95": [
+      0.0138,
+      0.0221
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.0171,
+     "ci95": [
+      0.0131,
+      0.0213
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.0181,
+     "ci95": [
+      0.0139,
+      0.0224
+     ]
+    },
+    "muon only": {
+     "value": 0.0171,
+     "ci95": [
+      0.0131,
+      0.0212
+     ]
+    },
+    "nm only": {
+     "value": 0.0179,
+     "ci95": [
+      0.0137,
+      0.0221
+     ]
+    }
+   },
+   "brier_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0001,
+     "ci95": [
+      0.0,
+      0.0003
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0003,
+     "ci95": [
+      0.0001,
+      0.0005
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0003,
+     "ci95": [
+      -0.0001,
+      0.0011
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0009,
+     "ci95": [
+      0.0002,
+      0.0018
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0012,
+     "ci95": [
+      0.0003,
+      0.0022
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0002,
+     "ci95": [
+      0.0,
+      0.0004
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": -0.0,
+     "ci95": [
+      -0.0001,
+      0.0001
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0009,
+     "ci95": [
+      0.0002,
+      0.0019
+     ]
+    },
+    "full - near": {
+     "value": 0.0006,
+     "ci95": [
+      0.0002,
+      0.0011
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0003,
+     "ci95": [
+      0.0001,
+      0.0006
+     ]
+    }
+   },
+   "hit_strict": {
+    "near": {
+     "value": 0.3131,
+     "ci95": [
+      0.2317,
+      0.3982
+     ]
+    },
+    "full": {
+     "value": 0.3838,
+     "ci95": [
+      0.2839,
+      0.5098
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.4141,
+     "ci95": [
+      0.2955,
+      0.5177
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.4545,
+     "ci95": [
+      0.3656,
+      0.5652
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.404,
+     "ci95": [
+      0.3043,
+      0.5313
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.4141,
+     "ci95": [
+      0.3146,
+      0.5104
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.4343,
+     "ci95": [
+      0.3465,
+      0.5408
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.4747,
+     "ci95": [
+      0.3571,
+      0.5698
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.4141,
+     "ci95": [
+      0.3177,
+      0.5111
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.3434,
+     "ci95": [
+      0.2667,
+      0.4409
+     ]
+    },
+    "muon only": {
+     "value": 0.4949,
+     "ci95": [
+      0.3868,
+      0.5807
+     ]
+    },
+    "nm only": {
+     "value": 0.3737,
+     "ci95": [
+      0.2653,
+      0.4688
+     ]
+    }
+   },
+   "hit_strict_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0303,
+     "ci95": [
+      -0.0561,
+      0.0819
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0707,
+     "ci95": [
+      -0.0126,
+      0.1653
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0202,
+     "ci95": [
+      -0.0578,
+      0.0958
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0303,
+     "ci95": [
+      -0.0792,
+      0.1064
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0505,
+     "ci95": [
+      -0.0562,
+      0.1553
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0909,
+     "ci95": [
+      -0.0098,
+      0.1512
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.101,
+     "ci95": [
+      0.0189,
+      0.1875
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0303,
+     "ci95": [
+      -0.0625,
+      0.1416
+     ]
+    },
+    "full - near": {
+     "value": 0.0707,
+     "ci95": [
+      -0.0257,
+      0.1881
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0202,
+     "ci95": [
+      -0.049,
+      0.1167
+     ]
+    }
+   },
+   "hit_window": {
+    "near": {
+     "value": 0.4867,
+     "ci95": [
+      0.3898,
+      0.5741
+     ]
+    },
+    "full": {
+     "value": 0.531,
+     "ci95": [
+      0.4167,
+      0.6273
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.5398,
+     "ci95": [
+      0.4388,
+      0.6355
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.5575,
+     "ci95": [
+      0.4667,
+      0.6609
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.5841,
+     "ci95": [
+      0.47,
+      0.6923
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.5487,
+     "ci95": [
+      0.4528,
+      0.6482
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.5575,
+     "ci95": [
+      0.4697,
+      0.6526
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.5575,
+     "ci95": [
+      0.4545,
+      0.6516
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.6106,
+     "ci95": [
+      0.5122,
+      0.7084
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.5133,
+     "ci95": [
+      0.4234,
+      0.6033
+     ]
+    },
+    "muon only": {
+     "value": 0.6372,
+     "ci95": [
+      0.547,
+      0.7222
+     ]
+    },
+    "nm only": {
+     "value": 0.5221,
+     "ci95": [
+      0.421,
+      0.6036
+     ]
+    }
+   },
+   "hit_window_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0088,
+     "ci95": [
+      -0.0504,
+      0.0833
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0265,
+     "ci95": [
+      -0.0297,
+      0.1301
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0531,
+     "ci95": [
+      -0.0213,
+      0.1417
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0177,
+     "ci95": [
+      -0.0556,
+      0.1163
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0265,
+     "ci95": [
+      -0.0594,
+      0.1321
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0265,
+     "ci95": [
+      -0.0336,
+      0.1093
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.1239,
+     "ci95": [
+      0.0333,
+      0.2202
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0265,
+     "ci95": [
+      -0.0727,
+      0.1323
+     ]
+    },
+    "full - near": {
+     "value": 0.0442,
+     "ci95": [
+      -0.07,
+      0.1587
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0088,
+     "ci95": [
+      -0.0486,
+      0.0693
+     ]
+    }
+   },
+   "pr_auc": {
+    "near": 0.0231,
+    "full": 0.0308,
+    "full + muon_cone": 0.0299,
+    "full + muon_selected": 0.033,
+    "full + nm_a1": 0.0333,
+    "full + nm_all": 0.0323,
+    "full + all_cr": 0.0329,
+    "full + muon_selected_no_field": 0.0329,
+    "near + muon_selected": 0.0277,
+    "near + all_cr": 0.0269,
+    "muon only": 0.0292,
+    "nm only": 0.0259
+   },
+   "n_train_hours": 85186,
+   "n_train_positive": 1962,
+   "n_events_window": 113,
+   "alarm_lead": {
+    "full": {
+     "n_warned": 60,
+     "median_first_alarm_h": 23.0,
+     "fraction_warned_6h_ahead": 0.531
+    },
+    "full + muon_selected": {
+     "n_warned": 63,
+     "median_first_alarm_h": 23.0,
+     "fraction_warned_6h_ahead": 0.5575
+    },
+    "full + all_cr": {
+     "n_warned": 63,
+     "median_first_alarm_h": 23.0,
+     "fraction_warned_6h_ahead": 0.5575
+    }
+   }
+  },
+  "L24_W12": {
+   "n_events": 90,
+   "n_hours": 63713,
+   "base_rate": 0.0169,
+   "auc": {
+    "near": {
+     "value": 0.5698,
+     "ci95": [
+      0.5161,
+      0.6242
+     ]
+    },
+    "full": {
+     "value": 0.6705,
+     "ci95": [
+      0.6065,
+      0.7338
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.6641,
+     "ci95": [
+      0.599,
+      0.7276
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.6681,
+     "ci95": [
+      0.6054,
+      0.73
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.6844,
+     "ci95": [
+      0.6178,
+      0.749
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.67,
+     "ci95": [
+      0.6084,
+      0.7309
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.6674,
+     "ci95": [
+      0.6095,
+      0.7276
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.671,
+     "ci95": [
+      0.6095,
+      0.7321
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.5889,
+     "ci95": [
+      0.5385,
+      0.6446
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.6058,
+     "ci95": [
+      0.5559,
+      0.6583
+     ]
+    },
+    "muon only": {
+     "value": 0.5434,
+     "ci95": [
+      0.5028,
+      0.588
+     ]
+    },
+    "nm only": {
+     "value": 0.5948,
+     "ci95": [
+      0.5337,
+      0.6482
+     ]
+    }
+   },
+   "auc_diff": {
+    "full + muon_cone - full": {
+     "value": -0.0064,
+     "ci95": [
+      -0.0139,
+      0.0004
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": -0.0024,
+     "ci95": [
+      -0.0094,
+      0.005
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0139,
+     "ci95": [
+      -0.004,
+      0.0355
+     ]
+    },
+    "full + nm_all - full": {
+     "value": -0.0005,
+     "ci95": [
+      -0.0352,
+      0.0292
+     ]
+    },
+    "full + all_cr - full": {
+     "value": -0.0031,
+     "ci95": [
+      -0.0357,
+      0.0263
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0005,
+     "ci95": [
+      -0.0053,
+      0.0067
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.0191,
+     "ci95": [
+      -0.0022,
+      0.0406
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0359,
+     "ci95": [
+      -0.0237,
+      0.0898
+     ]
+    },
+    "full - near": {
+     "value": 0.1006,
+     "ci95": [
+      0.03,
+      0.1713
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": -0.0026,
+     "ci95": [
+      -0.0094,
+      0.0053
+     ]
+    }
+   },
+   "brier": {
+    "near": {
+     "value": 0.0167,
+     "ci95": [
+      0.013,
+      0.0206
+     ]
+    },
+    "full": {
+     "value": 0.0172,
+     "ci95": [
+      0.0133,
+      0.0211
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.0173,
+     "ci95": [
+      0.0134,
+      0.0211
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.0174,
+     "ci95": [
+      0.0135,
+      0.0213
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.0174,
+     "ci95": [
+      0.0135,
+      0.0215
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.0179,
+     "ci95": [
+      0.0137,
+      0.0219
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.0181,
+     "ci95": [
+      0.0139,
+      0.0221
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.0174,
+     "ci95": [
+      0.0135,
+      0.0213
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.0167,
+     "ci95": [
+      0.0129,
+      0.0207
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.0174,
+     "ci95": [
+      0.0133,
+      0.0215
+     ]
+    },
+    "muon only": {
+     "value": 0.0167,
+     "ci95": [
+      0.0129,
+      0.0207
+     ]
+    },
+    "nm only": {
+     "value": 0.0172,
+     "ci95": [
+      0.0133,
+      0.0213
+     ]
+    }
+   },
+   "brier_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0,
+     "ci95": [
+      -0.0,
+      0.0001
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0002,
+     "ci95": [
+      0.0,
+      0.0004
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0002,
+     "ci95": [
+      -0.0001,
+      0.0007
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0007,
+     "ci95": [
+      0.0001,
+      0.0013
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0009,
+     "ci95": [
+      0.0002,
+      0.0016
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0002,
+     "ci95": [
+      0.0,
+      0.0004
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.0,
+     "ci95": [
+      -0.0001,
+      0.0001
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0007,
+     "ci95": [
+      0.0001,
+      0.0017
+     ]
+    },
+    "full - near": {
+     "value": 0.0005,
+     "ci95": [
+      0.0001,
+      0.001
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0002,
+     "ci95": [
+      0.0001,
+      0.0003
+     ]
+    }
+   },
+   "hit_strict": {
+    "near": {
+     "value": 0.3,
+     "ci95": [
+      0.2105,
+      0.3846
+     ]
+    },
+    "full": {
+     "value": 0.3889,
+     "ci95": [
+      0.279,
+      0.4935
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.4111,
+     "ci95": [
+      0.3,
+      0.5109
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.4111,
+     "ci95": [
+      0.3055,
+      0.5195
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.4111,
+     "ci95": [
+      0.3033,
+      0.5227
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.3778,
+     "ci95": [
+      0.2817,
+      0.4941
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.4111,
+     "ci95": [
+      0.3043,
+      0.5152
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.4111,
+     "ci95": [
+      0.301,
+      0.5213
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.3111,
+     "ci95": [
+      0.2235,
+      0.4096
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.3,
+     "ci95": [
+      0.2069,
+      0.4
+     ]
+    },
+    "muon only": {
+     "value": 0.2667,
+     "ci95": [
+      0.1621,
+      0.353
+     ]
+    },
+    "nm only": {
+     "value": 0.3222,
+     "ci95": [
+      0.2241,
+      0.4025
+     ]
+    }
+   },
+   "hit_strict_diff": {
+    "full + muon_cone - full": {
+     "value": 0.0222,
+     "ci95": [
+      -0.0361,
+      0.0795
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": 0.0222,
+     "ci95": [
+      -0.0471,
+      0.0965
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0222,
+     "ci95": [
+      -0.05,
+      0.1
+     ]
+    },
+    "full + nm_all - full": {
+     "value": -0.0111,
+     "ci95": [
+      -0.0922,
+      0.082
+     ]
+    },
+    "full + all_cr - full": {
+     "value": 0.0222,
+     "ci95": [
+      -0.0658,
+      0.1081
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": 0.0222,
+     "ci95": [
+      -0.0423,
+      0.0833
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.0111,
+     "ci95": [
+      -0.0652,
+      0.1053
+     ]
+    },
+    "near + all_cr - near": {
+     "value": 0.0,
+     "ci95": [
+      -0.1053,
+      0.1177
+     ]
+    },
+    "full - near": {
+     "value": 0.0889,
+     "ci95": [
+      -0.0268,
+      0.2084
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": 0.0333,
+     "ci95": [
+      -0.0274,
+      0.09
+     ]
+    }
+   },
+   "hit_window": {
+    "near": {
+     "value": 0.4862,
+     "ci95": [
+      0.4056,
+      0.5798
+     ]
+    },
+    "full": {
+     "value": 0.5505,
+     "ci95": [
+      0.4411,
+      0.6522
+     ]
+    },
+    "full + muon_cone": {
+     "value": 0.5229,
+     "ci95": [
+      0.4285,
+      0.633
+     ]
+    },
+    "full + muon_selected": {
+     "value": 0.5321,
+     "ci95": [
+      0.4432,
+      0.643
+     ]
+    },
+    "full + nm_a1": {
+     "value": 0.5596,
+     "ci95": [
+      0.4528,
+      0.6757
+     ]
+    },
+    "full + nm_all": {
+     "value": 0.5596,
+     "ci95": [
+      0.4638,
+      0.6408
+     ]
+    },
+    "full + all_cr": {
+     "value": 0.5413,
+     "ci95": [
+      0.4505,
+      0.6559
+     ]
+    },
+    "full + muon_selected_no_field": {
+     "value": 0.5413,
+     "ci95": [
+      0.4444,
+      0.6476
+     ]
+    },
+    "near + muon_selected": {
+     "value": 0.5963,
+     "ci95": [
+      0.4731,
+      0.697
+     ]
+    },
+    "near + all_cr": {
+     "value": 0.422,
+     "ci95": [
+      0.3333,
+      0.5226
+     ]
+    },
+    "muon only": {
+     "value": 0.5321,
+     "ci95": [
+      0.4486,
+      0.6289
+     ]
+    },
+    "nm only": {
+     "value": 0.4128,
+     "ci95": [
+      0.3226,
+      0.5048
+     ]
+    }
+   },
+   "hit_window_diff": {
+    "full + muon_cone - full": {
+     "value": -0.0275,
+     "ci95": [
+      -0.0612,
+      0.044
+     ]
+    },
+    "full + muon_selected - full": {
+     "value": -0.0183,
+     "ci95": [
+      -0.0556,
+      0.0485
+     ]
+    },
+    "full + nm_a1 - full": {
+     "value": 0.0092,
+     "ci95": [
+      -0.0541,
+      0.0962
+     ]
+    },
+    "full + nm_all - full": {
+     "value": 0.0092,
+     "ci95": [
+      -0.0606,
+      0.0862
+     ]
+    },
+    "full + all_cr - full": {
+     "value": -0.0092,
+     "ci95": [
+      -0.0784,
+      0.1138
+     ]
+    },
+    "full + muon_selected_no_field - full": {
+     "value": -0.0092,
+     "ci95": [
+      -0.0413,
+      0.049
+     ]
+    },
+    "near + muon_selected - near": {
+     "value": 0.1101,
+     "ci95": [
+      0.0095,
+      0.1809
+     ]
+    },
+    "near + all_cr - near": {
+     "value": -0.0642,
+     "ci95": [
+      -0.17,
+      0.0443
+     ]
+    },
+    "full - near": {
+     "value": 0.0642,
+     "ci95": [
+      -0.0593,
+      0.1667
+     ]
+    },
+    "full + all_cr - full + nm_all": {
+     "value": -0.0183,
+     "ci95": [
+      -0.0642,
+      0.0594
+     ]
+    }
+   },
+   "pr_auc": {
+    "near": 0.0219,
+    "full": 0.035,
+    "full + muon_cone": 0.0352,
+    "full + muon_selected": 0.035,
+    "full + nm_a1": 0.0355,
+    "full + nm_all": 0.0352,
+    "full + all_cr": 0.0359,
+    "full + muon_selected_no_field": 0.0347,
+    "near + muon_selected": 0.0254,
+    "near + all_cr": 0.0243,
+    "muon only": 0.022,
+    "nm only": 0.0247
+   },
+   "n_train_hours": 85178,
+   "n_train_positive": 1949,
+   "n_events_window": 109,
+   "alarm_lead": {
+    "full": {
+     "n_warned": 60,
+     "median_first_alarm_h": 35.0,
+     "fraction_warned_6h_ahead": 0.5505
+    },
+    "full + muon_selected": {
+     "n_warned": 58,
+     "median_first_alarm_h": 35.0,
+     "fraction_warned_6h_ahead": 0.5321
+    },
+    "full + all_cr": {
+     "n_warned": 59,
+     "median_first_alarm_h": 35.0,
+     "fraction_warned_6h_ahead": 0.5413
+    }
+   }
+  }
+ }
+}

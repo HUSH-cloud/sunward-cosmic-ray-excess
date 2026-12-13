@@ -1,0 +1,312 @@
+{
+  "n_events": 103,
+  "n_hours": 63713,
+  "base_rate": 0.0191,
+  "auc": {
+    "base": {
+      "value": 0.6781,
+      "ci95": [
+        0.6236,
+        0.7306
+      ]
+    },
+    "sun": {
+      "value": 0.7281,
+      "ci95": [
+        0.6776,
+        0.7779
+      ]
+    },
+    "others": {
+      "value": 0.7069,
+      "ci95": [
+        0.6529,
+        0.7604
+      ]
+    },
+    "all": {
+      "value": 0.725,
+      "ci95": [
+        0.6723,
+        0.7757
+      ]
+    }
+  },
+  "auc_diff": {
+    "sun - base": {
+      "value": 0.05,
+      "ci95": [
+        0.0256,
+        0.0742
+      ]
+    },
+    "all - others": {
+      "value": 0.018,
+      "ci95": [
+        0.0014,
+        0.0352
+      ]
+    },
+    "others - base": {
+      "value": 0.0289,
+      "ci95": [
+        0.0086,
+        0.0497
+      ]
+    },
+    "all - base": {
+      "value": 0.0469,
+      "ci95": [
+        0.0197,
+        0.0749
+      ]
+    },
+    "all - sun": {
+      "value": -0.0031,
+      "ci95": [
+        -0.0111,
+        0.0055
+      ]
+    }
+  },
+  "brier": {
+    "base": {
+      "value": 0.0191,
+      "ci95": [
+        0.0145,
+        0.0235
+      ]
+    },
+    "sun": {
+      "value": 0.019,
+      "ci95": [
+        0.0145,
+        0.0233
+      ]
+    },
+    "others": {
+      "value": 0.0192,
+      "ci95": [
+        0.0147,
+        0.0236
+      ]
+    },
+    "all": {
+      "value": 0.0191,
+      "ci95": [
+        0.0145,
+        0.0234
+      ]
+    }
+  },
+  "brier_diff": {
+    "sun - base": {
+      "value": -0.0001,
+      "ci95": [
+        -0.0003,
+        0.0001
+      ]
+    },
+    "all - others": {
+      "value": -0.0001,
+      "ci95": [
+        -0.0003,
+        0.0
+      ]
+    },
+    "others - base": {
+      "value": 0.0001,
+      "ci95": [
+        -0.0001,
+        0.0004
+      ]
+    },
+    "all - base": {
+      "value": 0.0,
+      "ci95": [
+        -0.0003,
+        0.0003
+      ]
+    },
+    "all - sun": {
+      "value": 0.0001,
+      "ci95": [
+        0.0,
+        0.0002
+      ]
+    }
+  },
+  "hit_strict": {
+    "base": {
+      "value": 0.4175,
+      "ci95": [
+        0.3137,
+        0.5354
+      ]
+    },
+    "sun": {
+      "value": 0.5631,
+      "ci95": [
+        0.4553,
+        0.6556
+      ]
+    },
+    "others": {
+      "value": 0.4563,
+      "ci95": [
+        0.3458,
+        0.6042
+      ]
+    },
+    "all": {
+      "value": 0.5534,
+      "ci95": [
+        0.4386,
+        0.6531
+      ]
+    }
+  },
+  "hit_strict_diff": {
+    "sun - base": {
+      "value": 0.1456,
+      "ci95": [
+        0.043,
+        0.2286
+      ]
+    },
+    "all - others": {
+      "value": 0.0971,
+      "ci95": [
+        0.0,
+        0.1579
+      ]
+    },
+    "others - base": {
+      "value": 0.0388,
+      "ci95": [
+        -0.0313,
+        0.1334
+      ]
+    },
+    "all - base": {
+      "value": 0.1359,
+      "ci95": [
+        0.036,
+        0.2157
+      ]
+    },
+    "all - sun": {
+      "value": -0.0097,
+      "ci95": [
+        -0.069,
+        0.0388
+      ]
+    }
+  },
+  "hit_window": {
+    "base": {
+      "value": 0.5339,
+      "ci95": [
+        0.4298,
+        0.6572
+      ]
+    },
+    "sun": {
+      "value": 0.6695,
+      "ci95": [
+        0.5785,
+        0.7586
+      ]
+    },
+    "others": {
+      "value": 0.6271,
+      "ci95": [
+        0.5126,
+        0.72
+      ]
+    },
+    "all": {
+      "value": 0.6525,
+      "ci95": [
+        0.5534,
+        0.74
+      ]
+    }
+  },
+  "hit_window_diff": {
+    "sun - base": {
+      "value": 0.1356,
+      "ci95": [
+        0.0339,
+        0.2328
+      ]
+    },
+    "all - others": {
+      "value": 0.0254,
+      "ci95": [
+        -0.0361,
+        0.1151
+      ]
+    },
+    "others - base": {
+      "value": 0.0932,
+      "ci95": [
+        0.007,
+        0.1466
+      ]
+    },
+    "all - base": {
+      "value": 0.1186,
+      "ci95": [
+        0.0161,
+        0.2204
+      ]
+    },
+    "all - sun": {
+      "value": -0.0169,
+      "ci95": [
+        -0.0656,
+        0.0161
+      ]
+    }
+  },
+  "pr_auc": {
+    "base": 0.0385,
+    "sun": 0.0481,
+    "others": 0.0419,
+    "all": 0.0478
+  },
+  "window_events": 118,
+  "operating_point": {
+    "base": {
+      "alarm_hours": 12743,
+      "positive_alarm_hours": 475,
+      "precision": 0.03727536686808444,
+      "warned_before_arrival_hour": 63
+    },
+    "sun": {
+      "alarm_hours": 12743,
+      "positive_alarm_hours": 602,
+      "precision": 0.04724162285176175,
+      "warned_before_arrival_hour": 77
+    },
+    "others": {
+      "alarm_hours": 12743,
+      "positive_alarm_hours": 540,
+      "precision": 0.04237620654476968,
+      "warned_before_arrival_hour": 71
+    },
+    "all": {
+      "alarm_hours": 12743,
+      "positive_alarm_hours": 594,
+      "precision": 0.046613827199246644,
+      "warned_before_arrival_hour": 74
+    }
+  },
+  "covered": {
+    "base": 63,
+    "sun": 79,
+    "others": 74,
+    "all": 77
+  }
+}

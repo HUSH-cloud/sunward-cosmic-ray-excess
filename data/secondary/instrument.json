@@ -1,0 +1,101 @@
+{
+  "network": "clean_network",
+  "n_stations": 17,
+  "kappa": {
+    "THUL": {
+      "Rc_GV": 0.0,
+      "kappa": 1.002
+    },
+    "INVK": {
+      "Rc_GV": 0.3,
+      "kappa": 0.979
+    },
+    "APTY": {
+      "Rc_GV": 0.65,
+      "kappa": 1.012
+    },
+    "OULU": {
+      "Rc_GV": 0.81,
+      "kappa": 1.008
+    },
+    "NEWK": {
+      "Rc_GV": 2.4,
+      "kappa": 0.933
+    },
+    "LMKS": {
+      "Rc_GV": 3.84,
+      "kappa": 1.03
+    },
+    "ROME": {
+      "Rc_GV": 6.27,
+      "kappa": 0.619
+    },
+    "ATHN": {
+      "Rc_GV": 8.53,
+      "kappa": 0.577
+    },
+    "SOPO": {
+      "Rc_GV": 0.1,
+      "kappa": 1.229
+    },
+    "KERG": {
+      "Rc_GV": 1.14,
+      "kappa": 0.962
+    },
+    "MOSC": {
+      "Rc_GV": 2.43,
+      "kappa": 0.968
+    },
+    "JUNG1": {
+      "Rc_GV": 4.5,
+      "kappa": 1.023
+    },
+    "AATB": {
+      "Rc_GV": 6.69,
+      "kappa": 0.81
+    },
+    "FSMT": {
+      "Rc_GV": 0.3,
+      "kappa": 1.002
+    },
+    "MXCO": {
+      "Rc_GV": 8.2,
+      "kappa": 0.648
+    },
+    "NAIN": {
+      "Rc_GV": 0.3,
+      "kappa": 0.973
+    },
+    "PWNK": {
+      "Rc_GV": 0.3,
+      "kappa": 0.964
+    }
+  },
+  "kappa_n_hours": 9413,
+  "station_noise_pct": {
+    "THUL": 0.4257,
+    "INVK": 0.4298,
+    "APTY": 0.4641,
+    "OULU": 0.4076,
+    "NEWK": 0.4525,
+    "LMKS": 0.6097,
+    "ROME": 0.3955,
+    "ATHN": 0.5121,
+    "SOPO": 0.5285,
+    "KERG": 0.5702,
+    "MOSC": 0.5791,
+    "JUNG1": 0.9224,
+    "AATB": 0.6052,
+    "FSMT": 0.4425,
+    "MXCO": 0.3599,
+    "NAIN": 0.4536,
+    "PWNK": 0.4762
+  },
+  "valid_hour_fraction": {
+    "this_network": 0.9976,
+    "this_network_2001_2016": 0.9963,
+    "this_network_2017_2026": 0.9998
+  },
+  "median_condition_number": 2.597,
+  "median_n_stations_per_hour": 15.0
+}

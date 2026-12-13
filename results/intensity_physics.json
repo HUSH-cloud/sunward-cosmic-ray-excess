@@ -1,0 +1,932 @@
+{
+ "n_events": 931,
+ "n_storm": 448,
+ "n_isolated": 357,
+ "n_isolated_storm": 151,
+ "pre_arrival": {
+  "tau0": {
+   "A1": {
+    "all_shocks_rho": {
+     "rho": -0.1405,
+     "ci95": [
+      -0.2112,
+      -0.0651
+     ],
+     "n": 931,
+     "se": 0.0366,
+     "min_detectable": 0.102
+    },
+    "occurrence_auc": {
+     "auc": 0.5979,
+     "ci95": [
+      0.5512,
+      0.6434
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.1714,
+     "ci95": [
+      -0.2627,
+      -0.0763
+     ],
+     "n": 448,
+     "se": 0.0481,
+     "min_detectable": 0.135
+    }
+   },
+   "disp": {
+    "all_shocks_rho": {
+     "rho": -0.1547,
+     "ci95": [
+      -0.2194,
+      -0.0861
+     ],
+     "n": 931,
+     "se": 0.0341,
+     "min_detectable": 0.095
+    },
+    "occurrence_auc": {
+     "auc": 0.6321,
+     "ci95": [
+      0.5899,
+      0.673
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.0895,
+     "ci95": [
+      -0.182,
+      0.0108
+     ],
+     "n": 448,
+     "se": 0.0488,
+     "min_detectable": 0.137
+    }
+   },
+   "B": {
+    "all_shocks_rho": {
+     "rho": -0.1107,
+     "ci95": [
+      -0.1827,
+      -0.0322
+     ],
+     "n": 930,
+     "se": 0.0386,
+     "min_detectable": 0.108
+    },
+    "occurrence_auc": {
+     "auc": 0.6233,
+     "ci95": [
+      0.5779,
+      0.6625
+     ],
+     "n_true": 448,
+     "n_false": 482
+    },
+    "within_storm_rho": {
+     "rho": 0.0089,
+     "ci95": [
+      -0.0967,
+      0.1064
+     ],
+     "n": 448,
+     "se": 0.0523,
+     "min_detectable": 0.146
+    }
+   }
+  },
+  "tau6": {
+   "A1": {
+    "all_shocks_rho": {
+     "rho": -0.1244,
+     "ci95": [
+      -0.1934,
+      -0.0452
+     ],
+     "n": 931,
+     "se": 0.0372,
+     "min_detectable": 0.104
+    },
+    "occurrence_auc": {
+     "auc": 0.5799,
+     "ci95": [
+      0.5321,
+      0.6256
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.163,
+     "ci95": [
+      -0.2558,
+      -0.0707
+     ],
+     "n": 448,
+     "se": 0.0481,
+     "min_detectable": 0.135
+    }
+   },
+   "disp": {
+    "all_shocks_rho": {
+     "rho": -0.1368,
+     "ci95": [
+      -0.2051,
+      -0.062
+     ],
+     "n": 931,
+     "se": 0.0361,
+     "min_detectable": 0.101
+    },
+    "occurrence_auc": {
+     "auc": 0.6097,
+     "ci95": [
+      0.5653,
+      0.6531
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.1205,
+     "ci95": [
+      -0.2093,
+      -0.0193
+     ],
+     "n": 448,
+     "se": 0.0489,
+     "min_detectable": 0.137
+    }
+   },
+   "B": {
+    "all_shocks_rho": {
+     "rho": -0.0773,
+     "ci95": [
+      -0.1531,
+      0.0042
+     ],
+     "n": 929,
+     "se": 0.0397,
+     "min_detectable": 0.111
+    },
+    "occurrence_auc": {
+     "auc": 0.5999,
+     "ci95": [
+      0.5548,
+      0.6399
+     ],
+     "n_true": 448,
+     "n_false": 481
+    },
+    "within_storm_rho": {
+     "rho": 0.0016,
+     "ci95": [
+      -0.1076,
+      0.1057
+     ],
+     "n": 448,
+     "se": 0.0549,
+     "min_detectable": 0.154
+    }
+   }
+  },
+  "tau12": {
+   "A1": {
+    "all_shocks_rho": {
+     "rho": -0.1503,
+     "ci95": [
+      -0.2194,
+      -0.0761
+     ],
+     "n": 931,
+     "se": 0.0358,
+     "min_detectable": 0.1
+    },
+    "occurrence_auc": {
+     "auc": 0.5902,
+     "ci95": [
+      0.5449,
+      0.6342
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.1616,
+     "ci95": [
+      -0.2631,
+      -0.0608
+     ],
+     "n": 448,
+     "se": 0.0519,
+     "min_detectable": 0.145
+    }
+   },
+   "disp": {
+    "all_shocks_rho": {
+     "rho": -0.1429,
+     "ci95": [
+      -0.2122,
+      -0.0696
+     ],
+     "n": 931,
+     "se": 0.0362,
+     "min_detectable": 0.101
+    },
+    "occurrence_auc": {
+     "auc": 0.6042,
+     "ci95": [
+      0.5564,
+      0.65
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.0989,
+     "ci95": [
+      -0.1955,
+      0.0035
+     ],
+     "n": 448,
+     "se": 0.0522,
+     "min_detectable": 0.146
+    }
+   },
+   "B": {
+    "all_shocks_rho": {
+     "rho": -0.0774,
+     "ci95": [
+      -0.1488,
+      -0.0009
+     ],
+     "n": 927,
+     "se": 0.0381,
+     "min_detectable": 0.107
+    },
+    "occurrence_auc": {
+     "auc": 0.5873,
+     "ci95": [
+      0.5425,
+      0.6288
+     ],
+     "n_true": 447,
+     "n_false": 480
+    },
+    "within_storm_rho": {
+     "rho": 0.0019,
+     "ci95": [
+      -0.1083,
+      0.1028
+     ],
+     "n": 447,
+     "se": 0.0533,
+     "min_detectable": 0.149
+    }
+   }
+  },
+  "tau24": {
+   "A1": {
+    "all_shocks_rho": {
+     "rho": -0.1045,
+     "ci95": [
+      -0.175,
+      -0.0305
+     ],
+     "n": 931,
+     "se": 0.0361,
+     "min_detectable": 0.101
+    },
+    "occurrence_auc": {
+     "auc": 0.5654,
+     "ci95": [
+      0.5183,
+      0.6091
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.1657,
+     "ci95": [
+      -0.2622,
+      -0.0641
+     ],
+     "n": 448,
+     "se": 0.0511,
+     "min_detectable": 0.143
+    }
+   },
+   "disp": {
+    "all_shocks_rho": {
+     "rho": -0.1378,
+     "ci95": [
+      -0.2068,
+      -0.0621
+     ],
+     "n": 931,
+     "se": 0.0371,
+     "min_detectable": 0.104
+    },
+    "occurrence_auc": {
+     "auc": 0.6031,
+     "ci95": [
+      0.5521,
+      0.6477
+     ],
+     "n_true": 448,
+     "n_false": 483
+    },
+    "within_storm_rho": {
+     "rho": -0.0581,
+     "ci95": [
+      -0.156,
+      0.0449
+     ],
+     "n": 448,
+     "se": 0.0513,
+     "min_detectable": 0.144
+    }
+   },
+   "B": {
+    "all_shocks_rho": {
+     "rho": -0.027,
+     "ci95": [
+      -0.1038,
+      0.0497
+     ],
+     "n": 926,
+     "se": 0.0398,
+     "min_detectable": 0.111
+    },
+    "occurrence_auc": {
+     "auc": 0.5597,
+     "ci95": [
+      0.5111,
+      0.604
+     ],
+     "n_true": 447,
+     "n_false": 479
+    },
+    "within_storm_rho": {
+     "rho": 0.0246,
+     "ci95": [
+      -0.0774,
+      0.123
+     ],
+     "n": 447,
+     "se": 0.052,
+     "min_detectable": 0.146
+    }
+   }
+  }
+ },
+ "positive_control_fd_depth": {
+  "all_shocks_rho": {
+   "rho": -0.4028,
+   "ci95": [
+    -0.4672,
+    -0.3294
+   ],
+   "n": 931,
+   "se": 0.035,
+   "min_detectable": 0.098
+  },
+  "occurrence_auc": {
+   "auc": 0.6966,
+   "ci95": [
+    0.6556,
+    0.7379
+   ],
+   "n_true": 448,
+   "n_false": 483
+  },
+  "within_storm_rho": {
+   "rho": -0.3898,
+   "ci95": [
+    -0.4854,
+    -0.287
+   ],
+   "n": 448,
+   "se": 0.0499,
+   "min_detectable": 0.14
+  }
+ },
+ "barrier_vs_orientation": {
+  "rho(fd_depth, vb_max)": {
+   "rho": 0.5142,
+   "ci95": [
+    0.4575,
+    0.565
+   ],
+   "n": 924,
+   "se": 0.0275,
+   "min_detectable": 0.077
+  },
+  "rho(fd_depth, ivbs)": {
+   "rho": 0.3105,
+   "ci95": [
+    0.2357,
+    0.3823
+   ],
+   "n": 905,
+   "se": 0.0381,
+   "min_detectable": 0.107
+  },
+  "rho(fd_depth, south_fraction | vb_max)": {
+   "rho": 0.044,
+   "ci95": [
+    -0.0342,
+    0.1223
+   ],
+   "n": 905,
+   "se": 0.0382,
+   "min_detectable": 0.107
+  },
+  "rho(fd_depth, min_dst)": {
+   "rho": -0.3857,
+   "ci95": [
+    -0.456,
+    -0.3125
+   ],
+   "n": 931,
+   "se": 0.0379,
+   "min_detectable": 0.106
+  },
+  "rho(fd_depth, min_dst | vb_max)": {
+   "rho": -0.1307,
+   "ci95": [
+    -0.2197,
+    -0.0485
+   ],
+   "n": 924,
+   "se": 0.0432,
+   "min_detectable": 0.121
+  },
+  "rho(min_dst, vb_max)": {
+   "rho": -0.5677,
+   "ci95": [
+    -0.6191,
+    -0.5071
+   ],
+   "n": 924,
+   "se": 0.0284,
+   "min_detectable": 0.079
+  },
+  "rho(min_dst, ivbs)": {
+   "rho": -0.7748,
+   "ci95": [
+    -0.8075,
+    -0.7374
+   ],
+   "n": 905,
+   "se": 0.0177,
+   "min_detectable": 0.05
+  },
+  "rho(min_dst, south_fraction | vb_max)": {
+   "rho": -0.6156,
+   "ci95": [
+    -0.6608,
+    -0.5656
+   ],
+   "n": 905,
+   "se": 0.0243,
+   "min_detectable": 0.068
+  },
+  "rho(min_dst, ivbs | fd_depth)": {
+   "rho": -0.7471,
+   "ci95": [
+    -0.7836,
+    -0.7043
+   ],
+   "n": 905,
+   "se": 0.0203,
+   "min_detectable": 0.057
+  },
+  "rho(A1_tau0, vb_max)": {
+   "rho": 0.1682,
+   "ci95": [
+    0.0863,
+    0.2403
+   ],
+   "n": 924,
+   "se": 0.0384,
+   "min_detectable": 0.108
+  },
+  "rho(A1_tau0, south_fraction | vb_max)": {
+   "rho": 0.0374,
+   "ci95": [
+    -0.0311,
+    0.112
+   ],
+   "n": 905,
+   "se": 0.0357,
+   "min_detectable": 0.1
+  },
+  "rho(A1_tau12, vb_max)": {
+   "rho": 0.1666,
+   "ci95": [
+    0.0851,
+    0.2419
+   ],
+   "n": 924,
+   "se": 0.0391,
+   "min_detectable": 0.109
+  },
+  "rho(A1_tau12, south_fraction | vb_max)": {
+   "rho": 0.0414,
+   "ci95": [
+    -0.0302,
+    0.1123
+   ],
+   "n": 905,
+   "se": 0.0362,
+   "min_detectable": 0.101
+  },
+  "rho(disp_tau0, vb_max)": {
+   "rho": 0.1831,
+   "ci95": [
+    0.1059,
+    0.2521
+   ],
+   "n": 924,
+   "se": 0.0375,
+   "min_detectable": 0.105
+  },
+  "rho(disp_tau12, vb_max)": {
+   "rho": 0.1578,
+   "ci95": [
+    0.0831,
+    0.2325
+   ],
+   "n": 924,
+   "se": 0.0384,
+   "min_detectable": 0.108
+  },
+  "rho(A1_tau12, vb_max | f107, dst_pre_tau12, A0drop_tau12)": {
+   "rho": 0.1196,
+   "ci95": [
+    0.0445,
+    0.1887
+   ],
+   "n": 924,
+   "se": 0.0363,
+   "min_detectable": 0.102
+  },
+  "rho(A1_tau0, vb_max | f107, dst_pre_tau0, A0drop_tau0)": {
+   "rho": 0.097,
+   "ci95": [
+    0.022,
+    0.163
+   ],
+   "n": 924,
+   "se": 0.0351,
+   "min_detectable": 0.098
+  },
+  "rho(B_tau12, vb_max | f107, dst_pre_tau12, A0drop_tau12)": {
+   "rho": 0.1474,
+   "ci95": [
+    0.0774,
+    0.2115
+   ],
+   "n": 921,
+   "se": 0.0342,
+   "min_detectable": 0.096
+  }
+ },
+ "n_isolated_by_rule_only": 401,
+ "barrier_vs_orientation_isolated": {
+  "rho(fd_depth, vb_max)": {
+   "rho": 0.5104,
+   "ci95": [
+    0.4157,
+    0.5993
+   ],
+   "n": 353,
+   "se": 0.0451,
+   "min_detectable": 0.126
+  },
+  "rho(fd_depth, ivbs)": {
+   "rho": 0.3557,
+   "ci95": [
+    0.2459,
+    0.4536
+   ],
+   "n": 347,
+   "se": 0.0536,
+   "min_detectable": 0.15
+  },
+  "rho(fd_depth, south_fraction | vb_max)": {
+   "rho": 0.0668,
+   "ci95": [
+    -0.0323,
+    0.1703
+   ],
+   "n": 347,
+   "se": 0.0522,
+   "min_detectable": 0.146
+  },
+  "rho(fd_depth, min_dst)": {
+   "rho": -0.4478,
+   "ci95": [
+    -0.5318,
+    -0.3627
+   ],
+   "n": 357,
+   "se": 0.0442,
+   "min_detectable": 0.124
+  },
+  "rho(fd_depth, min_dst | vb_max)": {
+   "rho": -0.258,
+   "ci95": [
+    -0.3617,
+    -0.1503
+   ],
+   "n": 353,
+   "se": 0.0559,
+   "min_detectable": 0.156
+  },
+  "rho(min_dst, vb_max)": {
+   "rho": -0.5078,
+   "ci95": [
+    -0.5899,
+    -0.4139
+   ],
+   "n": 353,
+   "se": 0.0452,
+   "min_detectable": 0.127
+  },
+  "rho(min_dst, ivbs)": {
+   "rho": -0.8189,
+   "ci95": [
+    -0.8584,
+    -0.7679
+   ],
+   "n": 347,
+   "se": 0.0223,
+   "min_detectable": 0.062
+  },
+  "rho(min_dst, south_fraction | vb_max)": {
+   "rho": -0.649,
+   "ci95": [
+    -0.7114,
+    -0.5731
+   ],
+   "n": 347,
+   "se": 0.0348,
+   "min_detectable": 0.097
+  },
+  "rho(min_dst, ivbs | fd_depth)": {
+   "rho": -0.7895,
+   "ci95": [
+    -0.8336,
+    -0.7377
+   ],
+   "n": 347,
+   "se": 0.0249,
+   "min_detectable": 0.07
+  },
+  "rho(A1_tau0, vb_max)": {
+   "rho": 0.1539,
+   "ci95": [
+    0.0484,
+    0.2561
+   ],
+   "n": 353,
+   "se": 0.0526,
+   "min_detectable": 0.147
+  },
+  "rho(A1_tau0, south_fraction | vb_max)": {
+   "rho": 0.0816,
+   "ci95": [
+    -0.0214,
+    0.1883
+   ],
+   "n": 347,
+   "se": 0.0531,
+   "min_detectable": 0.149
+  },
+  "rho(A1_tau12, vb_max)": {
+   "rho": 0.1754,
+   "ci95": [
+    0.0703,
+    0.2863
+   ],
+   "n": 353,
+   "se": 0.0539,
+   "min_detectable": 0.151
+  },
+  "rho(A1_tau12, south_fraction | vb_max)": {
+   "rho": 0.0662,
+   "ci95": [
+    -0.0332,
+    0.1686
+   ],
+   "n": 347,
+   "se": 0.0517,
+   "min_detectable": 0.145
+  },
+  "rho(disp_tau0, vb_max)": {
+   "rho": 0.1578,
+   "ci95": [
+    0.0532,
+    0.2515
+   ],
+   "n": 353,
+   "se": 0.0524,
+   "min_detectable": 0.147
+  },
+  "rho(disp_tau12, vb_max)": {
+   "rho": 0.1657,
+   "ci95": [
+    0.0693,
+    0.2528
+   ],
+   "n": 353,
+   "se": 0.0492,
+   "min_detectable": 0.138
+  },
+  "rho(A1_tau12, vb_max | f107, dst_pre_tau12, A0drop_tau12)": {
+   "rho": 0.17,
+   "ci95": [
+    0.0662,
+    0.2769
+   ],
+   "n": 353,
+   "se": 0.0534,
+   "min_detectable": 0.149
+  },
+  "rho(A1_tau0, vb_max | f107, dst_pre_tau0, A0drop_tau0)": {
+   "rho": 0.1353,
+   "ci95": [
+    0.0327,
+    0.2389
+   ],
+   "n": 353,
+   "se": 0.0531,
+   "min_detectable": 0.149
+  },
+  "rho(B_tau12, vb_max | f107, dst_pre_tau12, A0drop_tau12)": {
+   "rho": 0.0931,
+   "ci95": [
+    -0.0146,
+    0.1931
+   ],
+   "n": 351,
+   "se": 0.0537,
+   "min_detectable": 0.15
+  }
+ },
+ "pre_arrival_isolated": {
+  "tau0": {
+   "all_shocks_rho": {
+    "rho": -0.1346,
+    "ci95": [
+     -0.2332,
+     -0.0345
+    ],
+    "n": 357,
+    "se": 0.0506,
+    "min_detectable": 0.142
+   },
+   "occurrence_auc": {
+    "auc": 0.5578,
+    "ci95": [
+     0.4982,
+     0.6144
+    ],
+    "n_true": 151,
+    "n_false": 206
+   },
+   "within_storm_rho": {
+    "rho": -0.1193,
+    "ci95": [
+     -0.2775,
+     0.0488
+    ],
+    "n": 151,
+    "se": 0.0823,
+    "min_detectable": 0.23
+   }
+  },
+  "tau6": {
+   "all_shocks_rho": {
+    "rho": -0.1463,
+    "ci95": [
+     -0.2507,
+     -0.0392
+    ],
+    "n": 357,
+    "se": 0.0542,
+    "min_detectable": 0.152
+   },
+   "occurrence_auc": {
+    "auc": 0.5466,
+    "ci95": [
+     0.481,
+     0.607
+    ],
+    "n_true": 151,
+    "n_false": 206
+   },
+   "within_storm_rho": {
+    "rho": -0.1072,
+    "ci95": [
+     -0.2627,
+     0.0427
+    ],
+    "n": 151,
+    "se": 0.0784,
+    "min_detectable": 0.219
+   }
+  },
+  "tau12": {
+   "all_shocks_rho": {
+    "rho": -0.1432,
+    "ci95": [
+     -0.2454,
+     -0.0405
+    ],
+    "n": 357,
+    "se": 0.0532,
+    "min_detectable": 0.149
+   },
+   "occurrence_auc": {
+    "auc": 0.5497,
+    "ci95": [
+     0.4848,
+     0.6109
+    ],
+    "n_true": 151,
+    "n_false": 206
+   },
+   "within_storm_rho": {
+    "rho": -0.1178,
+    "ci95": [
+     -0.2704,
+     0.0375
+    ],
+    "n": 151,
+    "se": 0.0764,
+    "min_detectable": 0.214
+   }
+  },
+  "tau24": {
+   "all_shocks_rho": {
+    "rho": -0.1133,
+    "ci95": [
+     -0.2149,
+     -0.0126
+    ],
+    "n": 357,
+    "se": 0.0515,
+    "min_detectable": 0.144
+   },
+   "occurrence_auc": {
+    "auc": 0.5304,
+    "ci95": [
+     0.4698,
+     0.5926
+    ],
+    "n_true": 151,
+    "n_false": 206
+   },
+   "within_storm_rho": {
+    "rho": -0.2996,
+    "ci95": [
+     -0.446,
+     -0.1369
+    ],
+    "n": 151,
+    "se": 0.0772,
+    "min_detectable": 0.216
+   }
+  }
+ },
+ "positive_control_fd_depth_isolated": {
+  "all_shocks_rho": {
+   "rho": -0.4159,
+   "ci95": [
+    -0.5047,
+    -0.3283
+   ],
+   "n": 357,
+   "se": 0.0445,
+   "min_detectable": 0.125
+  },
+  "within_storm_rho": {
+   "rho": -0.4403,
+   "ci95": [
+    -0.5752,
+    -0.2809
+   ],
+   "n": 151,
+   "se": 0.0756,
+   "min_detectable": 0.212
+  }
+ }
+}
