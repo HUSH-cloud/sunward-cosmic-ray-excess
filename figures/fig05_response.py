@@ -1,5 +1,5 @@
-"""目录：图 4 读取两个物理量的标准化秩残差，比较同一批事件的偏秩关系。
-运行 python figures/fig04_response.py build/figures，输出 fig4_response.pdf。
+"""目录：图 5 读取两个物理量的标准化秩残差，比较同一批事件的偏秩关系。
+运行 python figures/fig05_response.py build/figures，输出 fig5_response.pdf。
 """
 import numpy as np
 import pandas as pd
@@ -25,4 +25,4 @@ for axis,quantity,key,title in zip(axes,['decrease','storm'],['fd_depth','min_ds
     axis.text(.055,.885,r'$\rho$ = '+f'{rho:.3f}',transform=axis.transAxes,fontsize=10.8)
 axes[0].set_ylabel('Response rank residual')
 figure.text(.51,-.035,'Southward fraction rank residual',ha='center',fontsize=11.2)
-save(figure,'fig4_response.pdf')
+save(figure,'fig5_response.pdf')

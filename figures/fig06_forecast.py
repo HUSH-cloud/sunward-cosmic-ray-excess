@@ -1,5 +1,5 @@
-"""目录：图 5 比较同一评分样本上加入缪子观测后的增量与配对区间。
-运行 python figures/fig05_forecast.py build/figures，输出 fig5_forecast.pdf。
+"""目录：图 6 比较同一评分样本上加入缪子观测后的增量与配对区间。
+运行 python figures/fig06_forecast.py build/figures，输出 fig6_forecast.pdf。
 """
 import json
 import numpy as np
@@ -29,4 +29,4 @@ axes[0].set_xticks([0,.02,.04,.06,.08])
 axes[1].set_xlim(-8,24)
 axes[1].set_xticks([-5,0,5,10,15,20])
 axes[0].set_ylabel('Forecast window (h)')
-save(figure,'fig5_forecast.pdf')
+save(figure,'fig6_forecast.pdf')
