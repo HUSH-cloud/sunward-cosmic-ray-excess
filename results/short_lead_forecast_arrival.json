@@ -778,57 +778,57 @@
     }
    },
    "icme_only": {
-    "n_events": 103,
-    "n_hours": 60915,
-    "base_rate": 0.0199,
+    "n_events": 104,
+    "n_hours": 60926,
+    "base_rate": 0.0201,
     "auc": {
      "full": {
-      "value": 0.7013,
+      "value": 0.7039,
       "ci95": [
-       0.6465,
-       0.7527
+       0.6485,
+       0.7553
       ]
      },
      "full + muon_cone": {
-      "value": 0.7091,
+      "value": 0.7117,
       "ci95": [
-       0.655,
-       0.7597
+       0.6572,
+       0.7633
       ]
      },
      "full + muon_selected": {
-      "value": 0.7396,
+      "value": 0.7418,
       "ci95": [
-       0.6861,
-       0.7871
+       0.6877,
+       0.7886
       ]
      },
      "full + nm_a1": {
-      "value": 0.7256,
+      "value": 0.7279,
       "ci95": [
-       0.6719,
-       0.7744
+       0.6734,
+       0.7765
       ]
      },
      "full + nm_all": {
-      "value": 0.7233,
+      "value": 0.7254,
       "ci95": [
-       0.6681,
-       0.7733
+       0.6699,
+       0.7755
       ]
      },
      "full + all_cr": {
-      "value": 0.751,
+      "value": 0.7528,
       "ci95": [
-       0.7038,
-       0.7996
+       0.7052,
+       0.8002
       ]
      },
      "full + muon_selected_no_field": {
-      "value": 0.739,
+      "value": 0.7412,
       "ci95": [
-       0.6857,
-       0.7858
+       0.688,
+       0.7883
       ]
      }
     },
@@ -837,93 +837,93 @@
       "value": 0.0078,
       "ci95": [
        -0.0025,
-       0.0196
+       0.0195
       ]
      },
      "full + muon_selected - full": {
-      "value": 0.0383,
+      "value": 0.0379,
       "ci95": [
-       0.02,
-       0.0584
+       0.0196,
+       0.0578
       ]
      },
      "full + nm_a1 - full": {
-      "value": 0.0243,
+      "value": 0.024,
       "ci95": [
-       0.0124,
-       0.0372
+       0.0122,
+       0.0368
       ]
      },
      "full + nm_all - full": {
-      "value": 0.022,
+      "value": 0.0215,
       "ci95": [
        -0.001,
-       0.0448
+       0.044
       ]
      },
      "full + all_cr - full": {
-      "value": 0.0497,
+      "value": 0.0489,
       "ci95": [
-       0.0232,
-       0.0769
+       0.0215,
+       0.0768
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": 0.0377,
+      "value": 0.0373,
       "ci95": [
-       0.0218,
-       0.0552
+       0.0216,
+       0.0546
       ]
      }
     },
     "brier": {
      "full": {
-      "value": 0.0218,
-      "ci95": [
-       0.0167,
-       0.0268
-      ]
-     },
-     "full + muon_cone": {
       "value": 0.0219,
       "ci95": [
        0.0168,
        0.0269
       ]
      },
-     "full + muon_selected": {
-      "value": 0.0222,
+     "full + muon_cone": {
+      "value": 0.022,
       "ci95": [
        0.0169,
-       0.0272
+       0.0271
       ]
      },
-     "full + nm_a1": {
-      "value": 0.0215,
-      "ci95": [
-       0.0165,
-       0.0264
-      ]
-     },
-     "full + nm_all": {
-      "value": 0.0219,
-      "ci95": [
-       0.0166,
-       0.0269
-      ]
-     },
-     "full + all_cr": {
+     "full + muon_selected": {
       "value": 0.0223,
       "ci95": [
        0.017,
-       0.0276
+       0.0273
       ]
      },
-     "full + muon_selected_no_field": {
+     "full + nm_a1": {
+      "value": 0.0216,
+      "ci95": [
+       0.0165,
+       0.0265
+      ]
+     },
+     "full + nm_all": {
       "value": 0.022,
       "ci95": [
        0.0168,
        0.027
+      ]
+     },
+     "full + all_cr": {
+      "value": 0.0224,
+      "ci95": [
+       0.0171,
+       0.0276
+      ]
+     },
+     "full + muon_selected_no_field": {
+      "value": 0.0221,
+      "ci95": [
+       0.0169,
+       0.0271
       ]
      }
     },
@@ -943,17 +943,17 @@
       ]
      },
      "full + nm_a1 - full": {
-      "value": -0.0004,
+      "value": -0.0003,
       "ci95": [
        -0.0007,
-       -0.0
+       0.0
       ]
      },
      "full + nm_all - full": {
       "value": 0.0001,
       "ci95": [
-       -0.0007,
-       0.0007
+       -0.0006,
+       0.0008
       ]
      },
      "full + all_cr - full": {
@@ -973,202 +973,202 @@
     },
     "hit_strict": {
      "full": {
-      "value": 0.4563,
+      "value": 0.4615,
       "ci95": [
-       0.3654,
-       0.557
+       0.3679,
+       0.5638
       ]
      },
      "full + muon_cone": {
-      "value": 0.4466,
+      "value": 0.4519,
       "ci95": [
-       0.3333,
-       0.578
+       0.3385,
+       0.5849
       ]
      },
      "full + muon_selected": {
-      "value": 0.5437,
+      "value": 0.5481,
       "ci95": [
-       0.45,
-       0.6383
+       0.4545,
+       0.6421
       ]
      },
      "full + nm_a1": {
-      "value": 0.5049,
+      "value": 0.5096,
       "ci95": [
-       0.4033,
-       0.6203
+       0.4083,
+       0.6282
       ]
      },
      "full + nm_all": {
-      "value": 0.5049,
+      "value": 0.5096,
       "ci95": [
-       0.3789,
-       0.6091
+       0.3809,
+       0.6112
       ]
      },
      "full + all_cr": {
-      "value": 0.5534,
+      "value": 0.5577,
       "ci95": [
-       0.4737,
-       0.69
+       0.4796,
+       0.6931
       ]
      },
      "full + muon_selected_no_field": {
-      "value": 0.534,
+      "value": 0.5385,
       "ci95": [
-       0.4433,
-       0.6325
+       0.4483,
+       0.6357
       ]
      }
     },
     "hit_strict_diff": {
      "full + muon_cone - full": {
-      "value": -0.0097,
+      "value": -0.0096,
       "ci95": [
-       -0.0784,
-       0.066
+       -0.0769,
+       0.0659
       ]
      },
      "full + muon_selected - full": {
-      "value": 0.0874,
+      "value": 0.0865,
       "ci95": [
-       0.0094,
-       0.1569
+       0.0092,
+       0.1563
       ]
      },
      "full + nm_a1 - full": {
-      "value": 0.0485,
+      "value": 0.0481,
       "ci95": [
-       -0.0086,
-       0.1083
+       -0.0082,
+       0.1066
       ]
      },
      "full + nm_all - full": {
-      "value": 0.0485,
+      "value": 0.0481,
       "ci95": [
-       -0.0426,
-       0.1261
+       -0.0421,
+       0.1237
       ]
      },
      "full + all_cr - full": {
-      "value": 0.0971,
+      "value": 0.0962,
       "ci95": [
-       0.0351,
-       0.2026
+       0.0348,
+       0.202
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": 0.0777,
+      "value": 0.0769,
       "ci95": [
        0.0,
-       0.1588
+       0.1575
       ]
      }
     },
     "hit_window": {
      "full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_cone": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
     "hit_window_diff": {
      "full + muon_cone - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1 - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
     "pr_auc": {
-     "full": 0.0557,
-     "full + muon_cone": 0.0545,
-     "full + muon_selected": 0.0601,
-     "full + nm_a1": 0.0568,
-     "full + nm_all": 0.067,
-     "full + all_cr": 0.0703,
-     "full + muon_selected_no_field": 0.0632
+     "full": 0.0576,
+     "full + muon_cone": 0.0566,
+     "full + muon_selected": 0.0619,
+     "full + nm_a1": 0.0583,
+     "full + nm_all": 0.0679,
+     "full + all_cr": 0.0712,
+     "full + muon_selected_no_field": 0.065
     }
    }
   },
@@ -1843,57 +1843,57 @@
     }
    },
    "icme_only": {
-    "n_events": 102,
-    "n_hours": 61032,
-    "base_rate": 0.0193,
+    "n_events": 103,
+    "n_hours": 61037,
+    "base_rate": 0.0194,
     "auc": {
      "full": {
-      "value": 0.7017,
+      "value": 0.7029,
       "ci95": [
-       0.6493,
-       0.751
+       0.65,
+       0.752
       ]
      },
      "full + muon_cone": {
-      "value": 0.7065,
+      "value": 0.7076,
       "ci95": [
-       0.6545,
-       0.7549
+       0.656,
+       0.7563
       ]
      },
      "full + muon_selected": {
-      "value": 0.7308,
+      "value": 0.7318,
       "ci95": [
-       0.6817,
-       0.7764
+       0.6825,
+       0.7769
       ]
      },
      "full + nm_a1": {
-      "value": 0.7229,
+      "value": 0.724,
       "ci95": [
-       0.6723,
-       0.771
+       0.6729,
+       0.7714
       ]
      },
      "full + nm_all": {
-      "value": 0.712,
+      "value": 0.713,
       "ci95": [
-       0.6587,
-       0.7633
+       0.659,
+       0.7644
       ]
      },
      "full + all_cr": {
-      "value": 0.7322,
+      "value": 0.733,
       "ci95": [
-       0.6835,
-       0.7795
+       0.6841,
+       0.7798
       ]
      },
      "full + muon_selected_no_field": {
-      "value": 0.73,
+      "value": 0.731,
       "ci95": [
-       0.681,
-       0.7744
+       0.6819,
+       0.775
       ]
      }
     },
@@ -1906,58 +1906,58 @@
       ]
      },
      "full + muon_selected - full": {
-      "value": 0.0291,
+      "value": 0.0289,
       "ci95": [
-       0.0137,
-       0.0451
+       0.0135,
+       0.0448
       ]
      },
      "full + nm_a1 - full": {
-      "value": 0.0212,
+      "value": 0.0211,
       "ci95": [
        0.0071,
-       0.0354
+       0.0352
       ]
      },
      "full + nm_all - full": {
-      "value": 0.0102,
+      "value": 0.0101,
       "ci95": [
-       -0.0147,
-       0.0327
+       -0.0149,
+       0.0326
       ]
      },
      "full + all_cr - full": {
-      "value": 0.0304,
+      "value": 0.0301,
       "ci95": [
-       0.005,
-       0.0549
+       0.0048,
+       0.0547
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": 0.0283,
+      "value": 0.0281,
       "ci95": [
-       0.015,
-       0.043
+       0.0148,
+       0.0428
       ]
      }
     },
     "brier": {
      "full": {
-      "value": 0.0215,
+      "value": 0.0216,
       "ci95": [
-       0.0165,
-       0.0265
+       0.0166,
+       0.0266
       ]
      },
      "full + muon_cone": {
-      "value": 0.0216,
+      "value": 0.0217,
       "ci95": [
-       0.0167,
-       0.0265
+       0.0169,
+       0.0266
       ]
      },
      "full + muon_selected": {
-      "value": 0.0221,
+      "value": 0.0222,
       "ci95": [
        0.017,
        0.0273
@@ -1974,21 +1974,21 @@
       "value": 0.0221,
       "ci95": [
        0.017,
-       0.0271
+       0.0272
       ]
      },
      "full + all_cr": {
       "value": 0.0228,
       "ci95": [
-       0.0176,
-       0.028
+       0.0177,
+       0.0281
       ]
      },
      "full + muon_selected_no_field": {
-      "value": 0.022,
+      "value": 0.0221,
       "ci95": [
-       0.0169,
-       0.0272
+       0.017,
+       0.0273
       ]
      }
     },
@@ -2038,93 +2038,93 @@
     },
     "hit_strict": {
      "full": {
-      "value": 0.451,
+      "value": 0.4563,
       "ci95": [
-       0.3589,
-       0.5715
+       0.3611,
+       0.5784
       ]
      },
      "full + muon_cone": {
-      "value": 0.4902,
+      "value": 0.4951,
       "ci95": [
-       0.3793,
-       0.5926
+       0.3826,
+       0.5983
       ]
      },
      "full + muon_selected": {
-      "value": 0.5392,
+      "value": 0.534,
       "ci95": [
-       0.4285,
-       0.6286
+       0.4314,
+       0.6355
       ]
      },
      "full + nm_a1": {
-      "value": 0.5196,
+      "value": 0.5243,
       "ci95": [
        0.4222,
-       0.6145
+       0.6195
       ]
      },
      "full + nm_all": {
-      "value": 0.5196,
+      "value": 0.5243,
       "ci95": [
-       0.4152,
-       0.6186
+       0.419,
+       0.6207
       ]
      },
      "full + all_cr": {
-      "value": 0.549,
+      "value": 0.5534,
       "ci95": [
-       0.4651,
-       0.6509
+       0.47,
+       0.6538
       ]
      },
      "full + muon_selected_no_field": {
-      "value": 0.5294,
+      "value": 0.534,
       "ci95": [
-       0.4205,
-       0.6364
+       0.4257,
+       0.6408
       ]
      }
     },
     "hit_strict_diff": {
      "full + muon_cone - full": {
-      "value": 0.0392,
+      "value": 0.0388,
       "ci95": [
-       -0.0375,
-       0.093
+       -0.0371,
+       0.0926
       ]
      },
      "full + muon_selected - full": {
-      "value": 0.0882,
+      "value": 0.0777,
       "ci95": [
-       -0.0091,
-       0.1461
+       -0.009,
+       0.145
       ]
      },
      "full + nm_a1 - full": {
-      "value": 0.0686,
+      "value": 0.068,
       "ci95": [
        -0.0193,
        0.1288
       ]
      },
      "full + nm_all - full": {
-      "value": 0.0686,
+      "value": 0.068,
       "ci95": [
        -0.0222,
-       0.1237
+       0.1226
       ]
      },
      "full + all_cr - full": {
-      "value": 0.098,
+      "value": 0.0971,
       "ci95": [
-       0.0092,
-       0.1947
+       0.0091,
+       0.193
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": 0.0784,
+      "value": 0.0777,
       "ci95": [
        0.0,
        0.1394
@@ -2133,107 +2133,107 @@
     },
     "hit_window": {
      "full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_cone": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
     "hit_window_diff": {
      "full + muon_cone - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1 - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
     "pr_auc": {
-     "full": 0.0473,
-     "full + muon_cone": 0.0459,
-     "full + muon_selected": 0.0528,
-     "full + nm_a1": 0.0527,
-     "full + nm_all": 0.0518,
-     "full + all_cr": 0.0535,
-     "full + muon_selected_no_field": 0.0535
+     "full": 0.0479,
+     "full + muon_cone": 0.0465,
+     "full + muon_selected": 0.0532,
+     "full + nm_a1": 0.0531,
+     "full + nm_all": 0.0521,
+     "full + all_cr": 0.0538,
+     "full + muon_selected_no_field": 0.054
     }
    }
   },
@@ -3198,96 +3198,96 @@
     },
     "hit_window": {
      "full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_cone": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
     "hit_window_diff": {
      "full + muon_cone - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1 - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
@@ -4263,96 +4263,96 @@
     },
     "hit_window": {
      "full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_cone": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },
     "hit_window_diff": {
      "full + muon_cone - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_a1 - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + nm_all - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + all_cr - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      },
      "full + muon_selected_no_field - full": {
-      "value": null,
+      "value": NaN,
       "ci95": [
-       null,
-       null
+       NaN,
+       NaN
       ]
      }
     },

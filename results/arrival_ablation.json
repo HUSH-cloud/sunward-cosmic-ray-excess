@@ -1,68 +1,68 @@
 {
-  "n_events": 103,
+  "n_events": 104,
   "n_hours": 63713,
-  "base_rate": 0.0191,
+  "base_rate": 0.0192,
   "auc": {
     "base": {
-      "value": 0.6781,
+      "value": 0.6802,
       "ci95": [
-        0.6236,
-        0.7306
+        0.6244,
+        0.7334
       ]
     },
     "sun": {
-      "value": 0.7281,
+      "value": 0.7296,
       "ci95": [
-        0.6776,
-        0.7779
+        0.679,
+        0.7786
       ]
     },
     "others": {
-      "value": 0.7069,
+      "value": 0.709,
       "ci95": [
         0.6529,
-        0.7604
+        0.7633
       ]
     },
     "all": {
-      "value": 0.725,
+      "value": 0.7266,
       "ci95": [
-        0.6723,
-        0.7757
+        0.6725,
+        0.7778
       ]
     }
   },
   "auc_diff": {
     "sun - base": {
-      "value": 0.05,
+      "value": 0.0494,
       "ci95": [
-        0.0256,
-        0.0742
+        0.0253,
+        0.0738
       ]
     },
     "all - others": {
-      "value": 0.018,
+      "value": 0.0176,
       "ci95": [
-        0.0014,
-        0.0352
+        0.0008,
+        0.0351
       ]
     },
     "others - base": {
-      "value": 0.0289,
+      "value": 0.0288,
       "ci95": [
-        0.0086,
-        0.0497
+        0.0088,
+        0.0495
       ]
     },
     "all - base": {
-      "value": 0.0469,
+      "value": 0.0464,
       "ci95": [
-        0.0197,
-        0.0749
+        0.0195,
+        0.0741
       ]
     },
     "all - sun": {
-      "value": -0.0031,
+      "value": -0.003,
       "ci95": [
         -0.0111,
         0.0055
@@ -71,31 +71,31 @@
   },
   "brier": {
     "base": {
+      "value": 0.0192,
+      "ci95": [
+        0.0145,
+        0.0237
+      ]
+    },
+    "sun": {
       "value": 0.0191,
       "ci95": [
         0.0145,
         0.0235
       ]
     },
-    "sun": {
-      "value": 0.019,
-      "ci95": [
-        0.0145,
-        0.0233
-      ]
-    },
     "others": {
-      "value": 0.0192,
+      "value": 0.0194,
       "ci95": [
         0.0147,
-        0.0236
+        0.0237
       ]
     },
     "all": {
-      "value": 0.0191,
+      "value": 0.0192,
       "ci95": [
-        0.0145,
-        0.0234
+        0.0146,
+        0.0235
       ]
     }
   },
@@ -138,175 +138,175 @@
   },
   "hit_strict": {
     "base": {
-      "value": 0.4175,
+      "value": 0.4231,
       "ci95": [
-        0.3137,
-        0.5354
+        0.3191,
+        0.5377
       ]
     },
     "sun": {
-      "value": 0.5631,
+      "value": 0.5673,
       "ci95": [
-        0.4553,
-        0.6556
+        0.4598,
+        0.6577
       ]
     },
     "others": {
-      "value": 0.4563,
+      "value": 0.4615,
       "ci95": [
-        0.3458,
-        0.6042
+        0.3513,
+        0.6088
       ]
     },
     "all": {
-      "value": 0.5534,
+      "value": 0.5577,
       "ci95": [
-        0.4386,
-        0.6531
+        0.4412,
+        0.6561
       ]
     }
   },
   "hit_strict_diff": {
     "sun - base": {
-      "value": 0.1456,
+      "value": 0.1442,
       "ci95": [
         0.043,
-        0.2286
+        0.2273
       ]
     },
     "all - others": {
-      "value": 0.0971,
+      "value": 0.0962,
       "ci95": [
         0.0,
         0.1579
       ]
     },
     "others - base": {
-      "value": 0.0388,
+      "value": 0.0385,
       "ci95": [
-        -0.0313,
+        -0.0309,
         0.1334
       ]
     },
     "all - base": {
-      "value": 0.1359,
+      "value": 0.1346,
       "ci95": [
-        0.036,
-        0.2157
+        0.0357,
+        0.213
       ]
     },
     "all - sun": {
-      "value": -0.0097,
+      "value": -0.0096,
       "ci95": [
-        -0.069,
+        -0.0678,
         0.0388
       ]
     }
   },
   "hit_window": {
     "base": {
-      "value": 0.5339,
+      "value": 0.5378,
       "ci95": [
-        0.4298,
-        0.6572
+        0.4336,
+        0.6593
       ]
     },
     "sun": {
-      "value": 0.6695,
+      "value": 0.6723,
       "ci95": [
-        0.5785,
-        0.7586
+        0.5798,
+        0.7611
       ]
     },
     "others": {
-      "value": 0.6271,
+      "value": 0.6303,
       "ci95": [
-        0.5126,
-        0.72
+        0.5167,
+        0.7219
       ]
     },
     "all": {
-      "value": 0.6525,
+      "value": 0.6555,
       "ci95": [
-        0.5534,
-        0.74
+        0.5555,
+        0.7431
       ]
     }
   },
   "hit_window_diff": {
     "sun - base": {
-      "value": 0.1356,
+      "value": 0.1345,
       "ci95": [
-        0.0339,
+        0.0336,
         0.2328
       ]
     },
     "all - others": {
-      "value": 0.0254,
+      "value": 0.0252,
       "ci95": [
         -0.0361,
         0.1151
       ]
     },
     "others - base": {
-      "value": 0.0932,
+      "value": 0.0924,
       "ci95": [
         0.007,
-        0.1466
+        0.1459
       ]
     },
     "all - base": {
-      "value": 0.1186,
+      "value": 0.1176,
       "ci95": [
-        0.0161,
-        0.2204
+        0.016,
+        0.2195
       ]
     },
     "all - sun": {
-      "value": -0.0169,
+      "value": -0.0168,
       "ci95": [
-        -0.0656,
-        0.0161
+        -0.0645,
+        0.016
       ]
     }
   },
   "pr_auc": {
-    "base": 0.0385,
-    "sun": 0.0481,
-    "others": 0.0419,
-    "all": 0.0478
+    "base": 0.039,
+    "sun": 0.0486,
+    "others": 0.0426,
+    "all": 0.0484
   },
-  "window_events": 118,
+  "window_events": 119,
   "operating_point": {
     "base": {
       "alarm_hours": 12743,
-      "positive_alarm_hours": 475,
-      "precision": 0.03727536686808444,
-      "warned_before_arrival_hour": 63
+      "positive_alarm_hours": 486,
+      "precision": 0.03813858589029271,
+      "warned_before_arrival_hour": 64
     },
     "sun": {
       "alarm_hours": 12743,
-      "positive_alarm_hours": 602,
-      "precision": 0.04724162285176175,
-      "warned_before_arrival_hour": 77
+      "positive_alarm_hours": 613,
+      "precision": 0.048104841873970024,
+      "warned_before_arrival_hour": 78
     },
     "others": {
       "alarm_hours": 12743,
-      "positive_alarm_hours": 540,
-      "precision": 0.04237620654476968,
-      "warned_before_arrival_hour": 71
+      "positive_alarm_hours": 551,
+      "precision": 0.04323942556697795,
+      "warned_before_arrival_hour": 72
     },
     "all": {
       "alarm_hours": 12743,
-      "positive_alarm_hours": 594,
-      "precision": 0.046613827199246644,
-      "warned_before_arrival_hour": 74
+      "positive_alarm_hours": 605,
+      "precision": 0.04747704622145492,
+      "warned_before_arrival_hour": 75
     }
   },
   "covered": {
-    "base": 63,
-    "sun": 79,
-    "others": 74,
-    "all": 77
+    "base": 64,
+    "sun": 80,
+    "others": 75,
+    "all": 78
   }
 }

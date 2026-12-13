@@ -74,8 +74,8 @@ def check_alerts(folder,scores):
                 assert hits==getattr(row,model), '事件覆盖数不一致'
             assert np.isclose(row.change,(row.muons-row.baseline)/row.events)
     six=profiles[(profiles.percentile==80)&(profiles.minimum_hours==6)].set_index('kind')
-    assert tuple(six.loc['active',['events','baseline','muons']])==(107,44,56)
-    assert tuple(six.loc['start',['events','baseline','muons']])==(104,14,28)
+    assert tuple(six.loc['active',['events','baseline','muons']])==(108,44,56)
+    assert tuple(six.loc['start',['events','baseline','muons']])==(105,14,28)
 
 def check_calibration(folder,scores):
     """输入复算目录及历史小时表，核对分箱频数、未来标签隔离和再校准误差。"""

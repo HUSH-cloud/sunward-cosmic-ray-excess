@@ -13,3 +13,9 @@ This dated local analysis plan (13 December 2026 in China) is not a public prere
 ## Additional multiplicity check
 
 After viewing the pointwise comparisons we added an approximate simultaneous band for all 96 coverage changes (12 minimum leads, two definitions, four thresholds). Each shared 27-day bootstrap draw produces the entire vector. Subtract each original estimate and divide by its bootstrap standard deviation, then take the 95th percentile of the draw-wise maximum absolute deviation as the common critical value. This family does not include the original model selection or the calibration and false-start diagnostics. The band does not correct for those other choices.
+
+## Catalog correction
+
+A check against the [Richardson–Cane list](https://izw1.caltech.edu/ACE/ASC/DATA/level3/icmetable2.htm) retrieved on 13 December 2026 found 498 matching disturbance timestamps since 2001. One ejecta start field used the single-digit day in "2024/09/4 1400". It had been read as missing, so the 10:32 UT disturbance that day had been treated as unassociated. We restored 14:00 UT as the ejecta start, checked all 498 starts and ends, and added a consistency test between catalog source and ejecta timestamps. The most recent upstream disturbance on 2 September excludes that event from both isolation samples. No matched event or reference changed.
+
+We reran the retrospective forecasts with corrected labels. No training example, predictor, alert threshold or original model score changed. Binned observed frequencies and subsequent recalibration coefficients can change with the labels. With equal alert duration the 0–12 h analysis now includes 119 events. With the previous 365 days setting each threshold, the 1–12 h test includes 111 events. Both models miss the restored event under this latter rule. The 2026 coverage audit and neutron comparison are unchanged. Earlier releases retain the original parsing error.

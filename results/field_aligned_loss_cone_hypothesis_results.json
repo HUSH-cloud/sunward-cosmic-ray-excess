@@ -723,8 +723,8 @@
  "iso5|icme": {
   "n_events": 140,
   "census": {
-   "n_candidates": 330,
-   "dropped_not_isolated": 182,
+   "n_candidates": 331,
+   "dropped_not_isolated": 183,
    "dropped_window_or_quiet": 8,
    "dropped_no_match": 0,
    "n_events": 140,

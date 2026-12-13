@@ -26,6 +26,15 @@ def verify_archive():
         expected, filename = line.split("  ", 1)
         actual = hashlib.sha256((ROOT / filename).read_bytes()).hexdigest()
         assert expected == actual, f"文件校验值不符 {filename}"
+    # 单位数日期也须解析。2024/09/4 是易漏读的一个抛射物起始时间。
+    arrivals = pd.read_csv(PRIMARY / "merged_interplanetary_disturbance_arrivals.csv",
+                           parse_dates=["time", "rc_icme_start", "rc_icme_end"])
+    linked = arrivals.source.str.startswith("RC")
+    assert len(arrivals) == 932 and linked.sum() == 498, "扰动目录与已核样本不符"
+    assert arrivals.time.is_unique and (linked == arrivals.rc_icme_start.notna()).all(), "缺少 ICME 起始时间"
+    assert (arrivals.loc[linked, "rc_icme_end"] >= arrivals.loc[linked, "rc_icme_start"]).all(), "ICME 时间顺序错误"
+    start = arrivals.set_index("time").loc[pd.Timestamp("2024-09-04 10:32Z"), "rc_icme_start"]
+    assert start == pd.Timestamp("2024-09-04 14:00Z"), "未正确读取 9 月 4 日的抛射物起始时间"
     main = read_json(PRIMARY / "primary_result_reference.json")
     assert main["gmdn_five_day_icme"]["n_selected"] == 140, "五天样本应有 140 次到达"
     assert main["gmdn_seven_day_icme"]["n_selected"] == 90, "七天样本应有 90 次到达"
@@ -37,8 +46,8 @@ def verify_archive():
     event = read_json(RESULTS / "event_consistency.json")["3"]["all"]
     assert (event["positive"], event["n"]) == (102, 140), "逐事件方向统计不符"
     forecast = read_json(RESULTS / "arrival_ablation.json")
-    assert forecast["window_events"] == 118, "预报事件分母不符"
-    assert forecast["covered"] == {"base": 63, "all": 77, "others": 74, "sun": 79}, "告警数不符"
+    assert forecast["window_events"] == 119, "预报事件分母不符"
+    assert forecast["covered"] == {"base": 64, "all": 78, "others": 75, "sun": 80}, "告警数不符"
     print(f"Verified {len(lines)} checksums, event samples and operating points.")
 
 

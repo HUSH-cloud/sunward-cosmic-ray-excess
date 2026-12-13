@@ -98,8 +98,8 @@
     "n_selected": 90,
     "n_references": 360,
     "census_before_icme_subsetting": {
-      "n_candidates": 330,
-      "dropped_not_isolated": 223,
+      "n_candidates": 331,
+      "dropped_not_isolated": 224,
       "dropped_window_or_quiet": 17,
       "dropped_no_match": 0,
       "n_events": 90,

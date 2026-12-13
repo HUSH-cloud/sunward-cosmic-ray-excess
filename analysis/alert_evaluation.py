@@ -1,7 +1,7 @@
 """目录：复核到达提前量、告警启动、虚警负担和概率校准。
 
 运行 python analysis/alert_evaluation.py build/forecast
-从 results/validation 读取已发布的两模型分数及 110 次可评估事件。输出逐事件、阈值、校准表。
+从 results/validation 读取已发布的两模型分数及 111 次可评估事件。输出逐事件、阈值、校准表。
 read_sample 核对目标。opportunities 记录每个提前量是否可观测。lead_profile 统计逐事件覆盖。
 threshold_checks 核算时长和虚警。fit_calibration 拟合截距与斜率。calibration 逐年验证并分箱。
 """
@@ -22,12 +22,12 @@ LEADS=np.arange(1,13)
 HOUR=pd.Timedelta(hours=1)
 
 def read_sample():
-    """返回 2017 起的分数、2018–2025 样本、110 个到达小时及 27 日块索引与配对权重。"""
+    """返回 2017 起的分数、2018–2025 样本、111 个到达小时及 27 日块索引与配对权重。"""
     scores=pd.read_csv(DATA/'rolling_scores.csv',parse_dates=['time']).set_index('time')
     events=pd.read_csv(DATA/'rolling_events.csv',parse_dates=['event_hour']).set_index('event_hour')
     test=scores.loc['2018':'2025']
     assert test.index.is_monotonic_increasing and test.index.is_unique, '时钟需唯一且递增'
-    assert len(test)==56781 and len(events)==110, '样本已改变'
+    assert len(test)==56781 and len(events)==111, '样本已改变'
     upcoming=np.zeros(len(test),bool)
     for arrival in events.index:
         upcoming |= (test.index>=arrival-12*HOUR) & (test.index<arrival)
@@ -37,7 +37,7 @@ def read_sample():
     return scores,test,events,index,weights
 
 def opportunities(test,events):
-    """输入测试小时和到达事件，返回事件×提前小时索引 (110,12) 和能否识别新告警的小时掩码。"""
+    """输入测试小时和到达事件，返回事件×提前小时索引 (111,12) 和能否识别新告警的小时掩码。"""
     # 第 1 列是到达前一小时，第 12 列为到达前十二小时。-1 表示该小时没有决策。
     times=events.index.repeat(12)-pd.to_timedelta(np.tile(LEADS,len(events)),unit='h')
     positions=test.index.get_indexer(times).reshape(len(events),12)

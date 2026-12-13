@@ -4,7 +4,9 @@ Reproducibility package for *Sunward Cosmic-Ray Excess in the Hours Before ICME-
 
 The analysis compares broad sunward and transverse sectors of the cosmic-ray arrival distribution before disturbances associated with interplanetary coronal mass ejections (ICMEs). It distinguishes event-aligned measurements from a retrospective hourly forecast experiment. The forecast target is the arrival of the disturbance at Earth. The models do not predict the strength of the subsequent storm.
 
-[Release 1.2.0](https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.2.0) · [Input dictionary and source credits](DATA.md) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
+[Release 1.2.1](https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.2.1) · [Input dictionary and source credits](DATA.md) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
+
+**Catalog correction in 1.2.1.** We restored the nonzero-padded ejecta date for 4 September 2024. The isolated event samples and their measurements are unchanged. Please use this release for the corrected continuous forecast labels, including the 111 evaluable arrivals in the rolling test. [Details](FORECAST_PROTOCOL.md#catalog-correction)
 
 ## Reproduce from the supplied hourly observations
 

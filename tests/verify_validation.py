@@ -44,7 +44,7 @@ def verify(folder):
     events=pd.read_csv(folder/'rolling_events.csv',parse_dates=['event_hour'])
     hours=pd.read_csv(folder/'rolling_scores.csv',parse_dates=['time']).set_index('time')
     stats=json.loads((folder/'rolling_summary.json').read_text())
-    assert len(events)==110 and len(hours.loc['2018':])==56781,'告警小时或事件数异常'
+    assert len(events)==111 and len(hours.loc['2018':])==56781,'告警小时或事件数异常'
     for col in ['baseline','muons','no_history','no_history_muons']:
         threshold=hours[col].rolling('365D',closed='left').quantile(.8)
         np.testing.assert_allclose(hours[col+'_threshold'],threshold,atol=1e-9,rtol=1e-7,equal_nan=True)

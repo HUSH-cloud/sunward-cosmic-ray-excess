@@ -73,13 +73,13 @@ def run(work):
         eligible = [position[t] for t in range(hour-11,hour+1) if t in position]
         if eligible:
             windows.append(np.array(eligible))
-    assert len(windows)==118 and len(strict)==103, '事件时刻匹配异常'
+    assert len(windows)==119 and len(strict)==104, '事件时刻匹配异常'
     pairs = [('sun','base'),('all','others'),('others','base'),('all','base'),('all','sun')]
     # 第 3 步：同一日历块上配对，比较逐小时区分度和事件获警比例。
     block = np.floor((features.index[test]-study.EPOCH)/pd.Timedelta(days=27)).to_numpy(int)
     report = forecast_intervals(models, y[test], block, np.array(strict), windows, pairs, 1000)
 
-    assert report['auc']['all']['value']==0.725 and report['auc']['base']['value']==0.6781, '基准与主分析不符'
+    assert report['auc']['all']['value']==0.7266 and report['auc']['base']['value']==0.6802, '基准与主分析不符'
     report['window_events'] = len(windows)
     # 逐小时阳性比例以告警小时为分母。按事件计数时，每次到达只计一次。
     report['operating_point'] = {}
