@@ -4,7 +4,7 @@ Reproducibility package for *Sunward Cosmic-Ray Excess in the Hours Before ICME-
 
 The analysis compares broad sunward and transverse sectors of the cosmic-ray arrival distribution before disturbances associated with interplanetary coronal mass ejections (ICMEs). It distinguishes event-aligned measurements from a retrospective hourly forecast experiment. The forecast target is the arrival of the disturbance at Earth. The models do not predict the strength of the subsequent storm.
 
-[Release 1.1.0](https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.1.0) · [Input dictionary and source credits](DATA.md) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
+[Release 1.2.0](https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.2.0) · [Input dictionary and source credits](DATA.md) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
 ## Reproduce from the supplied hourly observations
 
@@ -27,17 +27,36 @@ python analysis/transport_diagnostics.py build/validation
 python analysis/projection_controls.py build/validation
 python analysis/rolling_alerts.py build/validation
 python tests/verify_validation.py build/validation
+python analysis/alert_evaluation.py build/forecast
+python analysis/transfer_check.py build/forecast
+python tests/verify_forecast.py build/forecast
 ```
 
 The primary driver checks the matched samples, the earlier Nagoya observations, and the independent shock clock. The secondary driver fits hourly models, evaluates post-arrival associations, and runs the day-ahead storm comparison. Bootstrapping can take several minutes. The final check compares derived outputs with the release tables. It also verifies the input hashes. Generated files stay under `build/`.
 
 The channel-level decomposition, detector checks and candidate screening start one step earlier in the processing chain. Their tabulated outputs are included. To rerun those steps from telescope files, follow [the provider and reconstruction instructions](DATA.md#reconstructing-instrument-inputs).
 
+## Forecast follow-up
+
+[Design and analysis history](FORECAST_PROTOCOL.md) · [Output dictionary](DATA.md#forecast-follow-up)
+
+The 2018–2025 follow-up distinguishes an hour under warning from a new warning after an eligible quiet hour. It reports paired changes for all 96 combinations of minimum lead, threshold and alert definition, with both pointwise and simultaneous coverage intervals. The calibration audit uses the original hourly scores. Annual logistic recalibration is a separate diagnostic and does not alter the alert benchmark.
+
+**2026 status.** The public GMDN annual data needed for the original muon forecast were not available in the first half of 2026 in this snapshot. No muon performance estimate is reported for this period. The archive includes an exploratory check with a separate neutron-monitor noon harmonic model over January–June 2026. The input archive already contained these observations and event labels. This exercise is neither a prospective trial nor a substitute for the missing muon measurements.
+
+To test the raw-data replay now, use the original 80 annual files and the following command. The 2025 run reconstructs the first half of that year and checks all eligible probabilities and decisions against the frozen scores.
+
+```sh
+python analysis/replay_gmdn.py --raw external/gmdn_annual --year 2025 --output build/replay
+```
+
+For January–June 2026, first check that the detector geometry, channel conventions and provider corrections remain applicable. Add the three corresponding annual pressure-corrected files named in DATA.md. Run the same command with `--year 2026`. A missing year produces an error. This optional command fixes the coefficients, timing and original percentile rule and uses the archived Richardson–Cane, OMNI and risk-set snapshot. It is a historical replay, not a real-time feed. The released analysis requires no external annual files unless you run this raw-data check.
+
 ## Additional validation
 
 See [the validation design](VALIDATION.md) for the initial scope and [input details](DATA.md#validation-inputs). The additional checks combine historical Nagoya observations and geomagnetic sudden commencements in 1980–2000, detector support, independent spacecraft times, magnetic geometry and a past-only alert threshold. The later transport diagnostics and extra shock comparison are explicitly exploratory. The spacecraft and historical samples have different event definitions.
 
-The last four analyses read the released tables and write only to the specified output directory. Run them in the order shown. Instrument-level reconstruction from external records is optional. For the additional timing data, see the Ebro Observatory attribution and CC BY-NC 4.0 terms in DATA.md. The original software license does not cover these observations.
+The additional analyses read the released tables and write only to the specified output directory. Run them in the order shown. Instrument-level reconstruction from external records is optional. For the additional timing data, see the Ebro Observatory attribution and CC BY-NC 4.0 terms in DATA.md. The original software license does not cover these observations.
 
 ## Reproduce the figures
 
@@ -57,7 +76,7 @@ These commands render the six vector PDFs from the frozen tables in `results/`. 
 | Figure 3, individual contrasts and timing | `figures/fig03_timing.py` | `paired_contrasts.csv`, `sunward_muon_contrast_results.json` |
 | Figure 4, shock properties and sector projections | `figures/fig04_transport.py` | `validation/validation.json`, `validation/transport.json` |
 | Figure 5, partial rank associations | `figures/fig05_response.py` | `response_ranks.csv`, `intensity_physics.json` |
-| Figure 6, paired forecast differences | `figures/fig06_forecast.py` | `short_lead_forecast_icme_strict.json` |
+| Figure 6, forecast differences, lead and calibration | `figures/fig06_forecast.py` | `short_lead_forecast_icme_strict.json`, `forecast/lead_profile.csv`, `forecast/reliability.csv` |
 | Table 1, hourly predictors | `src/secondary/forecast_short_lead_events.py` and its feature builders | `data/secondary/selected_muon_features.json` |
 | Table 2, feature comparisons | `analysis/arrival_ablation.py` | `arrival_ablation.json` |
 | Table A1, directional screening | `src/secondary/reproduce_directional_event_analyses.py` | `muon_screening_table.csv` |

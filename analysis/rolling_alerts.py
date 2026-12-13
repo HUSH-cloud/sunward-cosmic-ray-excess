@@ -12,8 +12,6 @@ import numpy as np
 
 
 ROOT = Path(__file__).resolve().parents[1]
-output = Path(sys.argv[1])
-output.mkdir(exist_ok=True, parents=True)
 sys.path.insert(0, str(ROOT / 'src/secondary'))
 from reproduce_secondary_analyses import stage_inputs
 
@@ -105,8 +103,8 @@ def evaluate(hours,events):
     result['lost']=int(((audit.muons==0)&(audit.baseline==1)).sum())
     return result,audit
 
-def run(work):
-    """输入独立工作目录。拟合固定模型，2017 年只积累评分，2018–2025 年计分。"""
+def run(work,output):
+    """输入独立工作目录和输出目录。拟合固定模型，2017 年只积累评分，2018–2025 年计分。"""
     table,base,muons,target,train,test=prepare(work)
     import forecast_short_lead_events as study
     scores=pd.DataFrame(index=table.index[test])
@@ -128,5 +126,7 @@ def run(work):
     (output/'rolling_summary.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
 
 if __name__=='__main__':
+    output = Path(sys.argv[1])
+    output.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory() as workspace:
-        run(Path(workspace))
+        run(Path(workspace),output)
