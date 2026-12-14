@@ -13,10 +13,10 @@ authors:
     given-names: Wei
   - family-names: Wang
     given-names: Zhaoming
-version: "1.2.1"
-date-released: "2026-12-13"
+version: "1.3.0"
+date-released: "2026-12-15"
 repository-code: "https://github.com/HUSH-cloud/sunward-cosmic-ray-excess"
-url: "https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.2.1"
+url: "https://github.com/HUSH-cloud/sunward-cosmic-ray-excess/releases/tag/v1.3.0"
 license: MIT
 keywords:
   - cosmic rays

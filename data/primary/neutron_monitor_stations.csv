@@ -1,0 +1,18 @@
+nmdb_code,station,network_group,provider,station_url
+THUL,Thule,core,University of Delaware Department of Physics and Astronomy and Bartol Research Institute,https://www.nmdb.eu/station/thul/
+INVK,Inuvik,core,University of Delaware Department of Physics and Astronomy and Bartol Research Institute,https://www.nmdb.eu/station/invk/
+NEWK,Newark/Swarthmore,core,University of Delaware Department of Physics and Astronomy and Bartol Research Institute,https://www.nmdb.eu/station/newk/
+FSMT,Fort Smith,added,University of Delaware Department of Physics and Astronomy and Bartol Research Institute,https://www.nmdb.eu/station/fsmt/
+PWNK,Peawanuck,added,University of Delaware Department of Physics and Astronomy and Bartol Research Institute,https://www.nmdb.eu/station/pwnk/
+NAIN,Nain,added,University of Delaware Department of Physics and Astronomy and Bartol Research Institute,https://www.nmdb.eu/station/nain/
+SOPO,South Pole,core,University of Wisconsin–River Falls,https://www.nmdb.eu/station/sopo/
+ATHN,Athens,core,"Physics Department, National and Kapodistrian University of Athens",https://www.nmdb.eu/station/athn/
+KERG,Kerguelen,core,Observatoire de Paris and the French Polar Institute,https://www.nmdb.eu/station/kerg/
+JUNG1,Jungfraujoch,core,"Physikalisches Institut, University of Bern",https://www.nmdb.eu/station/jung1/
+MXCO,Mexico City,added,"Cosmic Ray Group, Geophysical Institute, National Autonomous University of Mexico",https://www.nmdb.eu/station/mxco/
+APTY,Apatity,core,Polar Geophysical Institute,https://www.nmdb.eu/station/apty/
+OULU,Oulu,core,"Sodankylä Geophysical Observatory, University of Oulu",https://www.nmdb.eu/station/oulu/
+LMKS,Lomnický štít,core,"Institute of Experimental Physics, Slovak Academy of Sciences",https://www.nmdb.eu/station/lmks/
+ROME,Rome,core,"SVIRCO Observatory, Italian National Institute for Astrophysics and Roma Tre University",https://www.nmdb.eu/station/rome/
+MOSC,Moscow,core,"Pushkov Institute of Terrestrial Magnetism, Ionosphere and Radio Wave Propagation",https://www.nmdb.eu/station/mosc/
+AATB,Almaty,added,Institute of Ionosphere of Kazakhstan,https://www.nmdb.eu/station/aatb/

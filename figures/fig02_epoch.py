@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 from style import BLUE, PURPLE, TEAL, INK, GRAY, RESULTS, plt, panel, save
 
-components=pd.read_csv(RESULTS/'epoch_parts.csv')
+components=pd.read_csv(RESULTS/'sector_intervals.csv')
 profile=pd.read_csv(RESULTS/'epoch_intervals.csv')
 centers=profile.bin_start.to_numpy()+3
 sunward=components.query("quantity=='cone_part'").difference.to_numpy()
@@ -20,12 +20,17 @@ for axis in (top,bottom):
     axis.axvline(0,color=GRAY,ls='--',lw=1,zorder=-1)
     axis.set_xticks(np.arange(-96,25,12))
 panel(top,'(a)  Changes relative to quiet intervals')
+# 从原始通道独立重建分量。阴影使用与净差相同的分块抽样。
+for name, color in [('cone_part',BLUE),('band_part',PURPLE)]:
+    sector=components[components.quantity==name]
+    assert np.array_equal(sector.bin_start, profile.bin_start), '两个角区须使用相同的时间箱'
+    top.fill_between(centers,sector.lower.to_numpy(),sector.upper.to_numpy(),lw=0,color=color,alpha=.16)
 top.plot(centers,sunward,'o-',ms=4.7,color=BLUE,markeredgecolor='white',markeredgewidth=.5,label='Sunward cone')
 top.plot(centers,transverse,'s--',ms=4.4,color=PURPLE,markerfacecolor='white',markeredgewidth=1.2,label='Transverse band')
 top.set_ylabel('Residual change (pp)')
-top.set_ylim(-.071,.084)
+top.set_ylim(-.086,.084)
 top.set_yticks([-.06,-.03,0,.03,.06])
-top.legend(loc='lower left',handlelength=2.2,ncol=2,borderaxespad=.48,columnspacing=1.2,handletextpad=.5)
+top.legend(loc='upper left',handlelength=2.2,ncol=2,borderaxespad=.48,columnspacing=1.2,handletextpad=.5)
 panel(bottom,'(b)  Sunward minus transverse change')
 bottom.fill_between(centers,profile.lower.to_numpy(),profile.upper.to_numpy(),lw=0,color='#C7E4ED',alpha=.83)
 bottom.plot(centers,net,'o-',ms=4.6,color=TEAL,markeredgecolor='white',markeredgewidth=.45)
